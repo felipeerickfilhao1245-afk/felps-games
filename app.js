@@ -29,7 +29,7 @@ const CONFIG = {
   logo: "assets/logo-controle.svg?v=e62508aea4",
   subtitulo: "Games & Eletrônicos",
   bio: "Controles, headsets, periféricos e acessórios para montar seu setup. Analiso especificações antes de recomendar.",
-  atualizado: "2026-11-28",
+  atualizado: "2026-11-29",
   dadosConfirmados: true
 };
 
@@ -451,9 +451,9 @@ const PRODUTOS = [
     emoji: "🔌",
     imagem: "",
     link: "https://meli.la/2UUJ7FX",
-    preco: "R$ 46,69",
+    preco: "R$ 47,50",
     precoAnterior: "R$ 69,90",
-    desconto: 33,
+    desconto: 32,
     estoque: true,
     full: false,
     descricao: "Hub USB-C de 8 portas da PDO que transforma uma única entrada USB-C em HDMI 4K, rede RJ45, duas USB-A 3.0, uma USB-C 3.1, leitor SD e microSD e uma porta USB-C PD de até 100 W. O corpo de alumínio ajuda a dissipar o calor e deixa a mesa mais organizada.",
