@@ -517,6 +517,30 @@ const PRODUTOS = [
     atencao: "A autonomia da bateria, o alcance do Bluetooth e o isolamento do som variam com o uso. Confira no anúncio o tempo de bateria por carga, se o cabo de carregamento acompanha o produto e a garantia.",
     testado: false,
     destaque: null
+  },
+  {
+    nome: "2 Analógico Magnético TMR Melhor Q Hall Effect Controle PS5",
+    pasta: "2-analogico-magnetico-tmr-melhor-q-hall-effect-controle-ps5",
+    nicho: "Games",
+    emoji: "🎮",
+    imagem: "",
+    link: "https://meli.la/1EdjpiJ",
+    preco: "R$ 73,99",
+    nota: 4.8,
+    avaliacoes: 1000,
+    estoque: true,
+    full: false,
+    descricao: "Par de módulos de analógico magnético TMR para o controle DualSense do PS5. A tecnologia usa sensores magnéticos sem contato físico entre as peças, o que reduz o desgaste e o drift com o tempo. As imagens mostram as duas peças e o controle DualSense.",
+    publico: "quem quer substituir os analógicos do controle PS5 e reduzir o drift",
+    pros: [
+      "Par com 2 módulos",
+      "Sensor magnético TMR",
+      "Compatível com DualSense do PS5",
+      "Proposta de reduzir desgaste e drift"
+    ],
+    atencao: "A compatibilidade é somente com controles do PS5 (DualSense), segundo o anúncio. A troca exige abrir o controle e pode exigir solda; confira no anúncio o que acompanha o kit, se o modelo serve na sua versão do controle e se a instalação afeta a garantia.",
+    testado: false,
+    destaque: null
   }
 ];
 

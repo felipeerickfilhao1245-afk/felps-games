@@ -4,6 +4,15 @@
    ============================================================ */
 
 window.IMAGENS_PRODUTOS = {
+  "2 analogico magnetico tmr melhor q hall effect controle ps5": [
+    "assets/produtos/2-analogico-magnetico-tmr-melhor-q-hall-effect-controle-ps5/01.webp?v=e711eb4ae2",
+    "assets/produtos/2-analogico-magnetico-tmr-melhor-q-hall-effect-controle-ps5/02.webp?v=3ba2498619",
+    "assets/produtos/2-analogico-magnetico-tmr-melhor-q-hall-effect-controle-ps5/03.webp?v=634db91b93",
+    "assets/produtos/2-analogico-magnetico-tmr-melhor-q-hall-effect-controle-ps5/04.webp?v=3f0de10daa",
+    "assets/produtos/2-analogico-magnetico-tmr-melhor-q-hall-effect-controle-ps5/05.webp?v=fec8554276",
+    "assets/produtos/2-analogico-magnetico-tmr-melhor-q-hall-effect-controle-ps5/06.webp?v=f02a5a2cf3",
+    "assets/produtos/2-analogico-magnetico-tmr-melhor-q-hall-effect-controle-ps5/07.webp?v=6e0dc20267"
+  ],
   "adaptador hub usb c 8 em 1 pdo cabo tipo c hdmi 4k rj45 ethernet leitor de cartao": [
     "assets/produtos/adaptador-hub-usb-c-8-em-1-pdo-cabo-tipo-c-hdmi-4k-rj45-ethernet-leitor-de-cartao/01.webp?v=135a7b3955",
     "assets/produtos/adaptador-hub-usb-c-8-em-1-pdo-cabo-tipo-c-hdmi-4k-rj45-ethernet-leitor-de-cartao/02.webp?v=a1b4ac687b",
