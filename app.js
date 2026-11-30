@@ -29,7 +29,7 @@ const CONFIG = {
   logo: "assets/logo-controle.svg?v=e62508aea4",
   subtitulo: "Games & Eletrônicos",
   bio: "Controles, headsets, periféricos e acessórios para montar seu setup. Analiso especificações antes de recomendar.",
-  atualizado: "2026-11-29",
+  atualizado: "2026-11-30",
   dadosConfirmados: true
 };
 
@@ -331,9 +331,9 @@ const PRODUTOS = [
     emoji: "🎮",
     imagem: "",
     link: "https://meli.la/2eNZ7RC",
-    preco: "R$ 339,99",
-    precoAnterior: "R$ 499,00",
-    desconto: 31,
+    preco: "R$ 409,97",
+    precoAnterior: "R$ 529,97",
+    desconto: 22,
     estoque: true,
     full: false,
     descricao: "Controle sem fio Microsoft para Xbox Series X|S e PC, com conexão Bluetooth e USB-C. O formato ergonômico e os botões conhecidos dos controles Xbox funcionam no console e no computador.",
