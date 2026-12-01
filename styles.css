@@ -826,6 +826,34 @@ button, input, select { font: inherit; }
   color: var(--muted);
 }
 
+.price-alt {
+  flex-basis: 100%;
+  margin-top: -4px;
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+.badge-low {
+  align-self: center;
+  padding: 2px 8px;
+  border: 1px solid #e0b75a;
+  border-radius: 999px;
+  background: #fff6da;
+  color: #6f4700;
+  font-size: 0.68rem;
+  font-weight: 800;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.badge-coupon {
+  flex-basis: 100%;
+  margin-top: -4px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #6f4700;
+}
+
 .pros {
   display: grid;
   gap: 6px;

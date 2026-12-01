@@ -234,7 +234,9 @@ const PRODUTOS = [
     emoji: "🎮",
     imagem: "",
     link: "https://meli.la/2Sf2jqQ",
-    preco: "R$ 119,90",
+    preco: "R$ 76,90",
+    precoAnterior: "R$ 119,90",
+    desconto: 35,
     nota: 4.2,
     avaliacoes: 351,
     estoque: true,
@@ -556,7 +558,8 @@ const HOSTS_OFICIAIS = new Set(["felpsgames.com.br", "www.felpsgames.com.br"]);
 const state = {
   busca: "",
   categoria: "Todos",
-  ordem: "destaques"
+  ordem: "destaques",
+  ofertas: {}
 };
 
 const $ = (id) => document.getElementById(id);
@@ -630,6 +633,18 @@ function registrarClique(hashProduto, origem) {
 function precoNumero(preco) {
   const limpo = String(preco || "").replace(/[^\d,]/g, "").replace(",", ".");
   return Number(limpo) || 0;
+}
+
+function formatarMoeda(valor) {
+  return Number(valor).toLocaleString("pt-BR", {
+    style: "currency",
+    currency: "BRL"
+  });
+}
+
+function ofertaDoProduto(produto) {
+  const ofertas = state.ofertas || {};
+  return ofertas[produto.pasta] || null;
 }
 
 function formatarData(iso) {
@@ -770,6 +785,7 @@ function cardHtml(produto, destaque, prioridade = false) {
 
   const temEstoque = produto.estoque !== false;
   const entregaFull = produto.full !== false;
+  const oferta = temEstoque ? ofertaDoProduto(produto) : null;
   const desconto = Number(produto.desconto);
   const temDesconto =
     temEstoque &&
@@ -782,6 +798,37 @@ function cardHtml(produto, destaque, prioridade = false) {
     ? `<span class="price-old"><span class="sr-only">Preço anterior: </span>${escapeHtml(produto.precoAnterior)}</span>
         <span class="badge-off">${desconto}% OFF</span>`
     : "";
+
+  const freteGratis = Boolean(oferta && oferta.freteGratis);
+  const envio = freteGratis
+    ? `Frete grátis${oferta.freteNota ? ` (${escapeHtml(oferta.freteNota)})` : ""}`
+    : entregaFull
+      ? "Armazenado e enviado pelo Mercado Livre"
+      : "Enviado pelo vendedor";
+  const outrosMeios =
+    oferta && Number.isFinite(Number(oferta.outrosMeios))
+      ? Number(oferta.outrosMeios)
+      : null;
+  const linhaOutrosMeios =
+    outrosMeios && Math.abs(outrosMeios - precoNumero(produto.preco)) >= 0.01
+      ? `<span class="price-alt">ou ${escapeHtml(formatarMoeda(outrosMeios))} em outros meios${oferta.semJuros ? " sem juros" : ""}</span>`
+      : "";
+  const diasMenor =
+    oferta && oferta.noMenorPreco
+      ? Math.min(30, Math.max(7, Number(oferta.diasHistorico) || 7))
+      : 0;
+  const seloMenor = diasMenor
+    ? `<span class="badge-low">Menor preço em ${diasMenor} dias</span>`
+    : "";
+  const seloCupom =
+    oferta && oferta.cupom
+      ? `<span class="badge-coupon">${escapeHtml(String(oferta.cupom).slice(0, 70))}</span>`
+      : "";
+  const notaPreco = !temEstoque
+    ? "último preço de referência"
+    : oferta && oferta.noPix
+      ? "à vista no Pix"
+      : "preço de referência";
 
   return `<article class="card${destaque ? " card--featured" : ""}">
     <div class="card-media">
@@ -796,12 +843,15 @@ function cardHtml(produto, destaque, prioridade = false) {
       <p class="ideal"><strong>Ideal para:</strong> ${escapeHtml(produto.publico)}</p>
       <div class="meta-row">
         <span class="stock${temEstoque ? "" : " stock--off"}">${temEstoque ? "Estoque disponível" : "Estoque indisponível"}</span>
-        <span class="shipping">${entregaFull ? "Armazenado e enviado pelo Mercado Livre" : "Enviado pelo vendedor"}</span>
+        <span class="shipping">${envio}</span>
       </div>
       <div class="price-row">
         <span class="price">${escapeHtml(produto.preco)}</span>
         ${seloDesconto}
-        <span class="price-note">${temEstoque ? "preço de referência" : "último preço de referência"}</span>
+        ${seloMenor}
+        <span class="price-note">${notaPreco}</span>
+        ${linhaOutrosMeios}
+        ${seloCupom}
       </div>
       <ul class="pros">${pros}</ul>
       ${atencaoHtml(produto)}
@@ -1067,6 +1117,27 @@ async function initContadorVisitas() {
   // Sem resposta e sem cache: mantem oculto para nao exibir numero errado.
 }
 
+async function carregarOfertas() {
+  if (typeof fetch !== "function") return;
+  try {
+    const versao = String(CONFIG.atualizado || "").replace(/\D/g, "");
+    const resposta = await fetch(`assets/ofertas.json?v=${versao}`, {
+      cache: "no-store",
+      credentials: "omit",
+      headers: { Accept: "application/json" },
+      signal: sinalDeTimeout(6000)
+    });
+    if (!resposta.ok) return;
+    const dados = await resposta.json();
+    if (!dados || !dados.produtos || typeof dados.produtos !== "object") return;
+    state.ofertas = dados.produtos;
+    renderTop();
+    renderGrid();
+  } catch {
+    // Sem o arquivo (file://, rede ou primeira publicacao): segue sem extras.
+  }
+}
+
 function init() {
   bindProfile();
   bindGalerias();
@@ -1077,6 +1148,7 @@ function init() {
   renderGrid();
   showStatusBanner();
   initContadorVisitas();
+  carregarOfertas();
 }
 
 document.addEventListener("DOMContentLoaded", init);

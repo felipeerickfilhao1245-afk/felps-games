@@ -1,0 +1,102 @@
+name: Monitor do site
+
+on:
+  schedule:
+    # A cada 15 minutos. O GitHub pode atrasar alguns minutos em horario de pico.
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      NTFY_TOPICO: ${{ secrets.NTFY_TOPICO }}
+
+    steps:
+      - name: Testar paginas, imagens e redirecionamento
+        run: |
+          set -uo pipefail
+          falhas=0
+
+          check() {
+            local url="$1"
+            local code
+            code=$(curl -sS -o /dev/null -w "%{http_code}" --max-time 20 \
+              --retry 2 --retry-delay 5 --retry-all-errors "$url" || echo "000")
+            echo "$url -> $code"
+            if [ "$code" != "200" ]; then
+              falhas=$((falhas + 1))
+            fi
+          }
+
+          check "https://felpsgames.com.br/"
+          check "https://felpsgames.com.br/app.js"
+          check "https://felpsgames.com.br/assets/ofertas.json"
+          check "https://felpsgames.com.br/assets/produtos/manifest.js"
+
+          if ! curl -sS --max-time 20 "https://felpsgames.com.br/" | grep -q "FELP'S GAMES"; then
+            echo "::error::A pagina inicial nao contem o nome do site"
+            falhas=$((falhas + 1))
+          fi
+
+          imagem=$(curl -sS --max-time 20 \
+            "https://felpsgames.com.br/assets/produtos/manifest.js" \
+            | grep -o 'assets/produtos/[^"]*\.webp[^"]*' | head -n 1)
+          if [ -z "$imagem" ]; then
+            echo "::error::O manifesto nao tem nenhuma imagem .webp"
+            falhas=$((falhas + 1))
+          else
+            check "https://felpsgames.com.br/$imagem"
+          fi
+
+          destino=$(curl -sS -o /dev/null -w "%{http_code} %{redirect_url}" \
+            --max-time 20 "http://felpsgames.com.br/" || echo "000 ")
+          echo "http://felpsgames.com.br/ -> $destino"
+          case "$destino" in
+            30[1278]*"https://felpsgames.com.br"*) ;;
+            *)
+              echo "::error::O redirecionamento http para https nao esta funcionando"
+              falhas=$((falhas + 1))
+              ;;
+          esac
+
+          if [ "$falhas" -ne 0 ]; then
+            echo "::error::$falhas verificacao(oes) falharam"
+            exit 1
+          fi
+
+          echo "Tudo certo: paginas, imagem e redirecionamento respondendo."
+
+      - name: Testar validade do certificado SSL
+        run: |
+          set -euo pipefail
+          fim=$(echo | openssl s_client -servername felpsgames.com.br \
+            -connect felpsgames.com.br:443 2>/dev/null \
+            | openssl x509 -noout -enddate | cut -d= -f2)
+          if [ -z "$fim" ]; then
+            echo "::error::Nao consegui ler o certificado SSL"
+            exit 1
+          fi
+          dias=$(( ( $(date -d "$fim" +%s) - $(date +%s) ) / 86400 ))
+          echo "Certificado expira em $fim (${dias} dias)"
+          if [ "$dias" -lt 15 ]; then
+            echo "::error::O certificado SSL expira em ${dias} dias"
+            exit 1
+          fi
+
+      - name: Avisar no ntfy
+        if: failure()
+        run: |
+          if [ -z "$NTFY_TOPICO" ]; then
+            echo "Segredo NTFY_TOPICO nao configurado; o GitHub avisa por e-mail."
+            exit 0
+          fi
+          curl -sS --max-time 15 -X POST "https://ntfy.sh/$NTFY_TOPICO" \
+            -H "Title: FELPS GAMES - site com problema" \
+            -H "Priority: high" \
+            -H "Tags: warning" \
+            -d "O monitor externo falhou. Veja https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}"
