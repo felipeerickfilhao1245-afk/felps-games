@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-02T09:00:26.475Z",
+  "atualizado": "2026-12-02T15:00:36.799Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 52.35,
@@ -72,8 +72,8 @@
       "noMenorPreco": false
     },
     "mouse-gamer-sem-fio": {
-      "preco": 19.9,
-      "desconto": 60,
+      "preco": 20.9,
+      "desconto": 58,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
@@ -268,16 +268,16 @@
       "noMenorPreco": false
     },
     "2-analogico-magnetico-tmr-melhor-q-hall-effect-controle-ps5": {
-      "preco": 73.99,
-      "desconto": 0,
+      "preco": 52.37,
+      "desconto": 29,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
-      "semJuros": true,
+      "semJuros": false,
       "noPix": false,
       "cupom": null,
-      "menor30d": 73.99,
-      "menor30dEm": "2026-12-01",
+      "menor30d": 52.37,
+      "menor30dEm": "2026-12-02",
       "diasHistorico": 0,
       "noMenorPreco": false
     }
