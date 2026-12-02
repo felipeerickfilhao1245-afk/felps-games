@@ -29,7 +29,7 @@ const CONFIG = {
   logo: "assets/logo-controle.svg?v=e62508aea4",
   subtitulo: "Games & Eletrônicos",
   bio: "Controles, headsets, periféricos e acessórios para montar seu setup. Analiso especificações antes de recomendar.",
-  atualizado: "2026-12-01",
+  atualizado: "2026-12-02",
   dadosConfirmados: true
 };
 
@@ -211,7 +211,9 @@ const PRODUTOS = [
     emoji: "🔊",
     imagem: "",
     link: "https://meli.la/1K3Wtax",
-    preco: "R$ 469,90",
+    preco: "R$ 446,40",
+    precoAnterior: "R$ 469,90",
+    desconto: 5,
     nota: 4.8,
     avaliacoes: 42546,
     estoque: true,
