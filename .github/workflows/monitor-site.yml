@@ -4,7 +4,13 @@ on:
   schedule:
     # A cada 15 minutos. O GitHub pode atrasar alguns minutos em horario de pico.
     - cron: "*/15 * * * *"
+  push:
+    branches: [main]
   workflow_dispatch:
+
+concurrency:
+  group: monitor-site
+  cancel-in-progress: true
 
 permissions:
   contents: read
@@ -17,6 +23,10 @@ jobs:
       NTFY_TOPICO: ${{ secrets.NTFY_TOPICO }}
 
     steps:
+      - name: Aguardar o GitHub Pages apos publicacao
+        if: github.event_name == 'push'
+        run: sleep 120
+
       - name: Testar paginas, imagens e redirecionamento
         run: |
           set -uo pipefail
@@ -26,7 +36,8 @@ jobs:
             local url="$1"
             local code
             code=$(curl -sS -o /dev/null -w "%{http_code}" --max-time 20 \
-              --retry 2 --retry-delay 5 --retry-all-errors "$url" || echo "000")
+              --retry 2 --retry-delay 5 --retry-all-errors "$url" || true)
+            code=${code:-000}
             echo "$url -> $code"
             if [ "$code" != "200" ]; then
               falhas=$((falhas + 1))
@@ -38,14 +49,19 @@ jobs:
           check "https://felpsgames.com.br/assets/ofertas.json"
           check "https://felpsgames.com.br/assets/produtos/manifest.js"
 
-          if ! curl -sS --max-time 20 "https://felpsgames.com.br/" | grep -q "FELP'S GAMES"; then
+          # Baixa para arquivo antes do grep: evita falso negativo de pipe
+          # (grep -q fecha o pipe cedo e o curl recebe SIGPIPE com pipefail).
+          curl -sS --max-time 20 --retry 2 --retry-delay 3 --retry-all-errors \
+            "https://felpsgames.com.br/" -o /tmp/home.html || true
+
+          if ! grep -q "FELP'S GAMES" /tmp/home.html 2>/dev/null; then
             echo "::error::A pagina inicial nao contem o nome do site"
             falhas=$((falhas + 1))
           fi
 
-          imagem=$(curl -sS --max-time 20 \
-            "https://felpsgames.com.br/assets/produtos/manifest.js" \
-            | grep -o 'assets/produtos/[^"]*\.webp[^"]*' | head -n 1)
+          curl -sS --max-time 20 --retry 2 --retry-delay 3 --retry-all-errors \
+            "https://felpsgames.com.br/assets/produtos/manifest.js" -o /tmp/manifest.js || true
+          imagem=$(grep -o 'assets/produtos/[^"]*\.webp[^"]*' /tmp/manifest.js | head -n 1 || true)
           if [ -z "$imagem" ]; then
             echo "::error::O manifesto nao tem nenhuma imagem .webp"
             falhas=$((falhas + 1))
@@ -54,7 +70,8 @@ jobs:
           fi
 
           destino=$(curl -sS -o /dev/null -w "%{http_code} %{redirect_url}" \
-            --max-time 20 "http://felpsgames.com.br/" || echo "000 ")
+            --max-time 20 "http://felpsgames.com.br/" || true)
+          destino=${destino:-000 }
           echo "http://felpsgames.com.br/ -> $destino"
           case "$destino" in
             30[1278]*"https://felpsgames.com.br"*) ;;
