@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-02T18:00:33.636Z",
+  "atualizado": "2026-12-02T21:00:32.304Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 52.35,
@@ -86,13 +86,13 @@
       "noMenorPreco": false
     },
     "caixa-de-som-bluetooth-portatil": {
-      "preco": 446.4,
-      "desconto": 5,
+      "preco": 470,
+      "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
-      "outrosMeios": 469.9,
+      "outrosMeios": null,
       "semJuros": false,
-      "noPix": true,
+      "noPix": false,
       "cupom": null,
       "menor30d": 446.4,
       "menor30dEm": "2026-12-02",
@@ -240,11 +240,11 @@
       "noMenorPreco": false
     },
     "cadeira-gamer-e-escritorio-x-ray-fit-com-led-rgb-ergonomica-cor-preta-couro-sintetico": {
-      "preco": 562.56,
-      "desconto": 43,
+      "preco": 584.11,
+      "desconto": 41,
       "freteGratis": true,
       "freteNota": null,
-      "outrosMeios": null,
+      "outrosMeios": 634.9,
       "semJuros": false,
       "noPix": true,
       "cupom": null,
