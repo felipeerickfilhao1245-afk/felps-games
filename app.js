@@ -26,7 +26,7 @@
 const CONFIG = {
   nome: "FELP'S GAMES",
   iniciais: "FG",
-  logo: "assets/logo-controle.svg?v=e62508aea4",
+  logo: "assets/logo-controle-natal.svg?v=faa45dc327",
   subtitulo: "Games & Eletrônicos",
   bio: "Controles, headsets, periféricos e acessórios para montar seu setup. Analiso especificações antes de recomendar.",
   atualizado: "2026-12-02",
