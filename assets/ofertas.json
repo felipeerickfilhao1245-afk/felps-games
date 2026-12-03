@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-03T00:00:32.568Z",
+  "atualizado": "2026-12-03T03:00:34.828Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 52.35,
@@ -86,13 +86,13 @@
       "noMenorPreco": false
     },
     "caixa-de-som-bluetooth-portatil": {
-      "preco": 446.4,
-      "desconto": 5,
+      "preco": 469.9,
+      "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
-      "outrosMeios": 469.9,
+      "outrosMeios": null,
       "semJuros": false,
-      "noPix": true,
+      "noPix": false,
       "cupom": null,
       "menor30d": 446.4,
       "menor30dEm": "2026-12-02",
@@ -114,16 +114,16 @@
       "noMenorPreco": false
     },
     "jogo-gta-5-ps5-grand-theft-auto-v-ps5-midia-fisica": {
-      "preco": 155.96,
-      "desconto": 21,
+      "preco": 152,
+      "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
       "semJuros": false,
       "noPix": false,
       "cupom": null,
-      "menor30d": 155.96,
-      "menor30dEm": "2026-12-01",
+      "menor30d": 152,
+      "menor30dEm": "2026-12-03",
       "diasHistorico": 1,
       "noMenorPreco": false
     },
@@ -166,11 +166,11 @@
       "cupom": null,
       "menor30d": 336.52,
       "menor30dEm": "2026-12-01",
-      "diasHistorico": 0,
+      "diasHistorico": 1,
       "noMenorPreco": false
     },
     "console-digital-sony-playstation-5-ps5-slim-2-jogos-astro-bot-e-gt7-branco-825": {
-      "preco": 5700,
+      "preco": 5993,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
@@ -198,7 +198,7 @@
       "noMenorPreco": false
     },
     "carregador-turbo-40w-para-iphone-11-12-13-14-pro-max-usb-branco": {
-      "preco": 39.99,
+      "preco": 39.9,
       "desconto": 20,
       "freteGratis": true,
       "freteNota": null,
@@ -206,8 +206,8 @@
       "semJuros": false,
       "noPix": false,
       "cupom": null,
-      "menor30d": 39.99,
-      "menor30dEm": "2026-12-01",
+      "menor30d": 39.9,
+      "menor30dEm": "2026-12-03",
       "diasHistorico": 1,
       "noMenorPreco": false
     },
