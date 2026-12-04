@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-04T15:00:32.052Z",
+  "atualizado": "2026-12-04T18:00:31.653Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 52.35,
@@ -170,7 +170,7 @@
       "noMenorPreco": false
     },
     "console-digital-sony-playstation-5-ps5-slim-2-jogos-astro-bot-e-gt7-branco-825": {
-      "preco": 5993,
+      "preco": 5700,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
@@ -268,16 +268,16 @@
       "noMenorPreco": false
     },
     "2-analogico-magnetico-tmr-melhor-q-hall-effect-controle-ps5": {
-      "preco": 52.37,
-      "desconto": 29,
+      "preco": 37.59,
+      "desconto": 49,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
       "semJuros": false,
       "noPix": false,
       "cupom": null,
-      "menor30d": 52.37,
-      "menor30dEm": "2026-12-02",
+      "menor30d": 37.59,
+      "menor30dEm": "2026-12-04",
       "diasHistorico": 2,
       "noMenorPreco": false
     }
