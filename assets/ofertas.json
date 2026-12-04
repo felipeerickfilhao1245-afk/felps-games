@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-04T09:00:30.248Z",
+  "atualizado": "2026-12-04T15:00:32.052Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 52.35,
@@ -226,16 +226,16 @@
       "noMenorPreco": false
     },
     "adaptador-hub-usb-c-8-em-1-pdo-cabo-tipo-c-hdmi-4k-rj45-ethernet-leitor-de-cartao": {
-      "preco": 54.02,
-      "desconto": 22,
+      "preco": 46.78,
+      "desconto": 33,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
       "semJuros": false,
       "noPix": false,
       "cupom": null,
-      "menor30d": 54.02,
-      "menor30dEm": "2026-12-01",
+      "menor30d": 46.78,
+      "menor30dEm": "2026-12-04",
       "diasHistorico": 2,
       "noMenorPreco": false
     },
