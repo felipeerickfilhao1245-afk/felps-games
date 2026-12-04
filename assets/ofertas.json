@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-04T00:00:31.383Z",
+  "atualizado": "2026-12-04T03:00:32.673Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 56.9,
@@ -114,13 +114,13 @@
       "noMenorPreco": false
     },
     "jogo-gta-5-ps5-grand-theft-auto-v-ps5-midia-fisica": {
-      "preco": 159.96,
-      "desconto": 23,
+      "preco": 155.96,
+      "desconto": 21,
       "freteGratis": true,
       "freteNota": null,
-      "outrosMeios": 172,
+      "outrosMeios": null,
       "semJuros": false,
-      "noPix": true,
+      "noPix": false,
       "cupom": null,
       "menor30d": 152,
       "menor30dEm": "2026-12-03",
@@ -156,17 +156,17 @@
       "noMenorPreco": false
     },
     "controle-microsoft-wireless-carbon-black-para-xbox-series-x-s-e-pc": {
-      "preco": 377.97,
-      "desconto": 28,
+      "preco": 338.34,
+      "desconto": 32,
       "freteGratis": true,
       "freteNota": null,
-      "outrosMeios": 419.97,
+      "outrosMeios": 388.9,
       "semJuros": false,
       "noPix": true,
       "cupom": null,
       "menor30d": 336.52,
       "menor30dEm": "2026-12-01",
-      "diasHistorico": 1,
+      "diasHistorico": 2,
       "noMenorPreco": false
     },
     "console-digital-sony-playstation-5-ps5-slim-2-jogos-astro-bot-e-gt7-branco-825": {
