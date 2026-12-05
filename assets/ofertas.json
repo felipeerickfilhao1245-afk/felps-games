@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-05T18:00:31.621Z",
+  "atualizado": "2026-12-05T21:00:31.484Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 52.35,
@@ -30,7 +30,7 @@
       "noMenorPreco": false
     },
     "grand-theft-auto-vi-playstation-5": {
-      "preco": 556,
+      "preco": 609,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
