@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-05T00:00:31.078Z",
+  "atualizado": "2026-12-05T09:00:31.702Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 52.35,
@@ -114,13 +114,13 @@
       "noMenorPreco": false
     },
     "jogo-gta-5-ps5-grand-theft-auto-v-ps5-midia-fisica": {
-      "preco": 155.96,
-      "desconto": 21,
+      "preco": 159.96,
+      "desconto": 23,
       "freteGratis": true,
       "freteNota": null,
-      "outrosMeios": null,
+      "outrosMeios": 172,
       "semJuros": false,
-      "noPix": false,
+      "noPix": true,
       "cupom": null,
       "menor30d": 152,
       "menor30dEm": "2026-12-03",
@@ -156,11 +156,11 @@
       "noMenorPreco": false
     },
     "controle-microsoft-wireless-carbon-black-para-xbox-series-x-s-e-pc": {
-      "preco": 338.34,
-      "desconto": 32,
+      "preco": 338.85,
+      "desconto": 15,
       "freteGratis": true,
       "freteNota": null,
-      "outrosMeios": 388.9,
+      "outrosMeios": 398.65,
       "semJuros": false,
       "noPix": true,
       "cupom": null,
