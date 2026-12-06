@@ -559,7 +559,8 @@ const state = {
   busca: "",
   categoria: "Todos",
   ordem: "destaques",
-  ofertas: {}
+  ofertas: {},
+  ultimaRecomendacao: null
 };
 
 const $ = (id) => document.getElementById(id);
@@ -652,6 +653,571 @@ function formatarData(iso) {
   if (partes.length !== 3 || !partes[0]) return "";
   const data = new Date(partes[0], partes[1] - 1, partes[2]);
   return data.toLocaleDateString("pt-BR");
+}
+
+/* ============================================================
+   BUSCA INTELIGENTE
+   Sinônimos, leitura de orçamento e relevância. Tudo local.
+   ============================================================ */
+
+const PALAVRAS_VAZIAS = new Set([
+  "a", "as", "o", "os", "de", "da", "das", "do", "dos", "e", "em",
+  "na", "nas", "no", "nos", "para", "por", "com", "um", "uma", "uns",
+  "umas", "que", "seu", "sua", "ao", "aos", "sem"
+]);
+
+const SINONIMOS_BUSCA = {
+  controle: ["joystick", "manete", "gamepad"],
+  controles: ["controle", "joystick", "manete", "gamepad"],
+  joystick: ["controle", "manete", "gamepad"],
+  manete: ["controle", "joystick", "gamepad"],
+  headset: ["fone", "fones", "microfone", "audio"],
+  fone: ["headset", "fones", "audio", "microfone"],
+  fones: ["fone", "headset", "audio"],
+  audio: ["fone", "headset", "som", "microfone"],
+  teclado: ["kit", "mecanico", "periferico"],
+  mouse: ["periferico", "kit"],
+  periferico: ["teclado", "mouse", "controle"],
+  console: ["videogame", "playstation", "xbox", "ps5"],
+  videogame: ["console", "jogo", "playstation", "xbox"],
+  ps5: ["playstation", "console", "sony", "dualsense"],
+  ps4: ["playstation", "console", "sony"],
+  playstation: ["ps5", "ps4", "console", "sony"],
+  xbox: ["console", "microsoft", "series"],
+  jogo: ["jogos", "gta", "midia", "fisica"],
+  jogos: ["jogo", "gta", "midia"],
+  gta: ["rockstar", "vice", "los", "santos"],
+  som: ["caixa", "alto", "falante", "bluetooth", "musica"],
+  caixa: ["som", "bluetooth", "musica"],
+  musica: ["som", "audio", "caixa"],
+  carregador: ["fonte", "turbo", "usb", "energia", "iphone"],
+  fonte: ["carregador", "energia"],
+  hub: ["adaptador", "usb", "portas", "hdmi", "ethernet"],
+  adaptador: ["hub", "usb", "hdmi"],
+  ssd: ["armazenamento", "nvme", "memoria", "kingston"],
+  armazenamento: ["ssd", "nvme", "memoria"],
+  cadeira: ["assento", "escritorio", "ergonomica", "conforto"],
+  suporte: ["monitor", "mesa", "prateleira"],
+  monitor: ["suporte", "tela", "mesa"],
+  energia: ["tomada", "carregador", "extensao", "filtro"],
+  bluetooth: ["wireless"],
+  wireless: ["bluetooth"],
+  barato: ["custo", "beneficio", "desconto"],
+  custo: ["barato", "beneficio", "desconto"],
+  beneficio: ["custo", "barato"]
+};
+
+// Quando a busca pede uma categoria clara, restringe o resultado a ela.
+// Plataformas e marcas ficam de fora para não esconder itens compatíveis.
+const TIPO_POR_TERMO = {
+  controle: "controle",
+  controles: "controle",
+  joystick: "controle",
+  manete: "controle",
+  gamepad: "controle",
+  headset: "audio",
+  headphone: "audio",
+  fone: "audio",
+  fones: "audio",
+  teclado: "periferico",
+  mouse: "periferico",
+  kit: "periferico",
+  console: "console",
+  videogame: "console",
+  jogo: "jogo",
+  jogos: "jogo",
+  gta: "jogo",
+  cadeira: "cadeira",
+  suporte: "suporte",
+  monitor: "suporte",
+  ssd: "armazenamento",
+  nvme: "armazenamento",
+  hub: "hub",
+  adaptador: "hub",
+  carregador: "energia",
+  fonte: "energia",
+  extensao: "energia",
+  regua: "energia",
+  caixa: "som",
+  som: "som"
+};
+
+const REGEX_ORCAMENTO = /(?:(?:at[eé]|abaixo de|menos de|no m[aá]ximo|max\.?)\s*(?:r\$\s*)?|r\$\s*)(\d{1,3}(?:\.\d{3})*(?:,\d{2})?|\d+(?:[.,]\d{1,2})?)/i;
+
+function numeroOrcamento(valor) {
+  let texto = String(valor || "").trim();
+
+  // Formato brasileiro (1.500 / 1.500,00) tem ponto de milhar.
+  // Formato com ponto decimal (100.50) é mantido como decimal.
+  if (/^\d{1,3}(?:\.\d{3})+(?:,\d{1,2})?$/.test(texto)) {
+    texto = texto.replace(/\./g, "").replace(",", ".");
+  } else {
+    texto = texto.replace(",", ".");
+  }
+
+  const numero = Number(texto);
+  return Number.isFinite(numero) ? numero : null;
+}
+
+function analisarBusca(texto) {
+  const original = String(texto || "");
+  const achado = original.match(REGEX_ORCAMENTO);
+  const orcamento = achado ? numeroOrcamento(achado[1]) : null;
+  const semValor = (achado
+    ? original.replace(achado[0], " ").replace(/\b(reais?|conto|pilas?)\b/gi, " ")
+    : original
+  ).replace(/\bsem\s+fio\b/gi, " bluetooth ");
+
+  const termos = normalize(semValor)
+    .split(" ")
+    .filter((termo) => termo.length >= 2 && !PALAVRAS_VAZIAS.has(termo));
+
+  const tipos = new Set();
+  for (const termo of termos) {
+    const tipo = TIPO_POR_TERMO[termo];
+    if (tipo) tipos.add(tipo);
+  }
+
+  return {
+    termos,
+    tipo: tipos.size === 1 ? [...tipos][0] : null,
+    orcamento: orcamento && orcamento > 0 ? orcamento : null,
+    trechoOrcamento: achado ? achado[0] : ""
+  };
+}
+
+function gruposDaBusca(termos) {
+  return termos.map((termo) => {
+    const grupo = new Set([termo]);
+    for (const extra of SINONIMOS_BUSCA[termo] || []) {
+      for (const parte of normalize(extra).split(" ")) {
+        if (parte) grupo.add(parte);
+      }
+    }
+    return [...grupo];
+  });
+}
+
+function textoDoProduto(produto) {
+  return ` ${normalize([
+    produto.nome,
+    produto.nicho,
+    produto.descricao,
+    produto.publico,
+    (produto.pros || []).join(" ")
+  ].join(" "))} `;
+}
+
+function produtoCombinaBusca(produto, grupos) {
+  const alvo = textoDoProduto(produto);
+  return grupos.every((grupo) => grupo.some((termo) => alvo.includes(` ${termo} `)));
+}
+
+function pontuarBusca(produto, grupos) {
+  const nomeBase = normalize(produto.nome);
+  const nome = ` ${nomeBase} `;
+  let pontos = 0;
+
+  for (const grupo of grupos) {
+    pontos += grupo.some((termo) => nome.includes(` ${termo} `)) ? 2 : 1;
+  }
+
+  // Quem começa pelo termo digitado é mais específico que um kit ou
+  // um título de marketplace que só cita a palavra no meio.
+  const termoPrincipal = grupos[0] && grupos[0][0];
+  if (termoPrincipal && nomeBase.startsWith(`${termoPrincipal} `)) {
+    pontos += 1;
+  }
+
+  return pontos;
+}
+
+function atualizarOrcamentoVisivel(orcamento) {
+  const caixa = $("budgetHint");
+  if (!caixa) return;
+
+  if (!orcamento) {
+    caixa.hidden = true;
+    caixa.innerHTML = "";
+    return;
+  }
+
+  caixa.hidden = false;
+  caixa.innerHTML = `<span>Orçamento: até ${escapeHtml(formatarMoeda(orcamento))}</span><button type="button" data-limpar-orcamento aria-label="Remover filtro de orçamento">×</button>`;
+}
+
+/* ============================================================
+   ASSISTENTE DE COMPRA
+   Ranking local, explicável e sem enviar dados para fora.
+   ============================================================ */
+
+const USOS_POR_TIPO = {
+  controle: ["jogar"],
+  audio: ["jogar", "musica", "trabalho", "celular"],
+  periferico: ["jogar", "trabalho", "mesa"],
+  console: ["jogar"],
+  jogo: ["jogar"],
+  cadeira: ["jogar", "trabalho", "mesa"],
+  suporte: ["trabalho", "mesa", "jogar"],
+  som: ["musica", "celular"],
+  energia: ["trabalho", "mesa", "celular"],
+  hub: ["trabalho", "mesa", "celular"],
+  armazenamento: ["jogar", "trabalho"],
+  reparo: [],
+  acessorio: []
+};
+
+const ROTULOS_USO = {
+  jogar: "jogar",
+  trabalho: "trabalhar ou estudar",
+  musica: "ouvir música e ver vídeos",
+  mesa: "melhorar a mesa",
+  celular: "usar no celular e no dia a dia"
+};
+
+const ROTULOS_PLATAFORMA = {
+  pc: "PC / notebook",
+  playstation: "PlayStation 5",
+  xbox: "Xbox",
+  celular: "celular / tablet"
+};
+
+const ROTULOS_PRIORIDADE = {
+  custo: "custo-benefício",
+  nota: "melhor nota",
+  desconto: "maior desconto",
+  frete: "frete grátis / envio Full"
+};
+
+function tipoDoProduto(produto) {
+  // O nome manda: descrições de marketplace citam "jogo", "console" e
+  // "controle" como acessório e acabam classificando o produto errado.
+  const nome = normalize(produto.nome);
+
+  if (/\banalogico\b|\bmodulo\b|hall effect|\btmr\b/.test(nome)) return "reparo";
+  if (/\bconsole\b/.test(nome)) return "console";
+  if (/\bjogo\b|\bgta\b|grand theft auto/.test(nome)) return "jogo";
+  if (/\bcadeira\b/.test(nome)) return "cadeira";
+  if (/\bsuporte\b/.test(nome) && /\bmonitor\b/.test(nome)) return "suporte";
+  if (/\bssd\b|\bnvme\b/.test(nome)) return "armazenamento";
+  if (/\bhub\b|\badaptador\b/.test(nome)) return "hub";
+  if (/\bextensao\b|\bfiltro de linha\b|\btomada\b|\bregua\b|\bcarregador\b/.test(nome)) return "energia";
+  if (/\bcaixa\b/.test(nome) && /\bamplificada\b|\bsom\b/.test(nome)) return "som";
+  if (/\bteclado\b|\bmouse\b/.test(nome)) return "periferico";
+  if (/\bcontrole\b|\bjoystick\b|\bmanete\b|\bgamepad\b/.test(nome)) return "controle";
+  if (/\bheadset\b|\bfone\b/.test(nome)) return "audio";
+
+  const texto = normalize(`${produto.descricao} ${produto.publico}`);
+  if (/\bconsole\b/.test(texto)) return "console";
+  if (/\bjogo\b|\bgta\b|grand theft auto/.test(texto)) return "jogo";
+  if (/\bcadeira\b/.test(texto)) return "cadeira";
+  if (/\bsuporte\b/.test(texto) && /\bmonitor\b/.test(texto)) return "suporte";
+  if (/\bssd\b|\bnvme\b/.test(texto)) return "armazenamento";
+  if (/\bhub\b|\badaptador\b/.test(texto)) return "hub";
+  if (/\bextensao\b|\bfiltro de linha\b|\btomada\b|\bregua\b|\bcarregador\b/.test(texto)) return "energia";
+  if (/\bcaixa\b/.test(texto) && /\bamplificada\b|\bsom\b/.test(texto)) return "som";
+  if (/\bteclado\b|\bmouse\b/.test(texto)) return "periferico";
+  if (/\bcontrole\b|\bjoystick\b|\bmanete\b|\bgamepad\b/.test(texto)) return "controle";
+  if (/\bheadset\b|\bfone\b/.test(texto)) return "audio";
+  return "acessorio";
+}
+
+function plataformasDoProduto(produto) {
+  const texto = normalize([
+    produto.nome,
+    produto.descricao,
+    produto.publico,
+    (produto.pros || []).join(" ")
+  ].join(" "));
+  const lista = new Set();
+  const tipo = tipoDoProduto(produto);
+
+  if (/\bpc\b|\bnotebook\b|\bcomputador\b|\bdesktop\b|\bmacbook\b|\bwindows\b/.test(texto)) lista.add("pc");
+  if (/\bps5\b|\bplaystation\s*5\b|\bdualsense\b/.test(texto)) lista.add("playstation");
+  if (/\bxbox\b|\bseries\s*[xs]\b/.test(texto)) lista.add("xbox");
+  if (/\bcelular\b|\bsmartphone\b|\biphone\b|\btablet\b|\bandroid\b|\bipad\b/.test(texto)) lista.add("celular");
+
+  if (!lista.size) {
+    if (tipo === "periferico") lista.add("pc");
+    else if (["controle", "audio", "energia", "suporte", "acessorio"].includes(tipo)) lista.add("universal");
+  }
+
+  return [...lista];
+}
+
+function nomeResumido(produto) {
+  const nome = String(produto.nome || "").replace(/\s+/g, " ").trim();
+  const separador = nome.search(/\s[-–—]\s|,\s/);
+  let base = separador > 24 ? nome.slice(0, separador) : nome;
+
+  if (base.length > 64) base = `${base.slice(0, 61).trimEnd()}...`;
+  return base;
+}
+
+function avaliarProduto(produto, preferencias) {
+  const tipo = tipoDoProduto(produto);
+  const usos = USOS_POR_TIPO[tipo] || [];
+  const plataformas = plataformasDoProduto(produto);
+  const preco = precoNumero(produto.preco);
+  const nota = Number(produto.nota) || 0;
+  const desconto = Number(produto.desconto) || 0;
+  const oferta = ofertaDoProduto(produto);
+  const freteGratis = Boolean(oferta && oferta.freteGratis);
+  const motivos = [];
+  let pontos = 0;
+
+  // Uso (30 pontos).
+  if (usos.includes(preferencias.uso)) {
+    pontos += 30;
+    motivos.push(`Ideal para ${ROTULOS_USO[preferencias.uso] || preferencias.uso}`);
+  } else if (usos.length) {
+    pontos += 8;
+  }
+
+  // Plataforma (20 pontos).
+  let plataformaOk = false;
+  if (preferencias.plataforma === "qualquer") {
+    pontos += 20;
+    plataformaOk = true;
+  } else if (plataformas.includes(preferencias.plataforma)) {
+    pontos += 20;
+    plataformaOk = true;
+    motivos.push(`Compatível com ${ROTULOS_PLATAFORMA[preferencias.plataforma]}`);
+  } else if (plataformas.includes("universal")) {
+    pontos += 10;
+    motivos.push("Funciona em diferentes aparelhos");
+  }
+
+  // Orçamento (20 pontos).
+  if (preferencias.orcamento <= 0) {
+    pontos += 20;
+  } else if (preco <= preferencias.orcamento) {
+    pontos += 20;
+    motivos.push(`Dentro do orçamento de ${formatarMoeda(preferencias.orcamento)}`);
+  } else if (preco <= preferencias.orcamento * 1.2) {
+    pontos += 8;
+  }
+
+  // Nota (15 pontos).
+  pontos += (nota / 5) * 15;
+  if (nota >= 4.7) {
+    const notaTexto = nota.toLocaleString("pt-BR", {
+      minimumFractionDigits: 1,
+      maximumFractionDigits: 1
+    });
+    motivos.push(`Nota ${notaTexto} no anúncio`);
+  }
+
+  // Desconto (10 pontos).
+  pontos += Math.min(10, desconto / 5);
+  if (desconto >= 20) motivos.push(`${desconto}% de desconto`);
+
+  // Envio (5 pontos).
+  pontos += freteGratis ? 5 : produto.full ? 4 : 2;
+  if (freteGratis) motivos.push("Frete grátis");
+  else if (produto.full) motivos.push("Enviado pelo Mercado Livre");
+
+  // Prioridade escolhida (10 pontos).
+  if (preferencias.prioridade === "nota") {
+    pontos += (nota / 5) * 10;
+    if (nota >= 4.8) motivos.push("Uma das melhores notas da vitrine");
+  } else if (preferencias.prioridade === "desconto") {
+    pontos += Math.min(10, desconto / 6);
+  } else if (preferencias.prioridade === "frete") {
+    pontos += freteGratis ? 10 : produto.full ? 6 : 2;
+  } else {
+    pontos += Math.max(0, Math.min(10, 10 - preco / 700));
+  }
+
+  const percentual = Math.max(1, Math.min(99, Math.round((pontos / 110) * 100)));
+
+  return {
+    produto,
+    percentual,
+    motivos,
+    plataformaOk,
+    compativel: plataformaOk || plataformas.includes("universal"),
+    preco,
+    tipo
+  };
+}
+
+function recomendarProdutos(preferencias) {
+  const disponiveis = PRODUTOS.filter((produto) => produto.estoque !== false);
+  const relevantes = disponiveis.filter((produto) => {
+    const usos = USOS_POR_TIPO[tipoDoProduto(produto)] || [];
+    return usos.includes(preferencias.uso);
+  });
+  const avaliados = (relevantes.length ? relevantes : disponiveis)
+    .map((produto) => avaliarProduto(produto, preferencias))
+    .sort((a, b) => b.percentual - a.percentual || a.preco - b.preco);
+
+  const compativeis = preferencias.plataforma === "qualquer"
+    ? avaliados
+    : avaliados.filter((item) => item.compativel);
+  const base = compativeis.length ? compativeis : avaliados;
+
+  const dentroDoOrcamento = preferencias.orcamento > 0
+    ? base.filter((item) => item.preco <= preferencias.orcamento)
+    : base;
+  const lista = (dentroDoOrcamento.length ? dentroDoOrcamento : base).slice(0, 3);
+
+  return {
+    lista,
+    semDentroDoOrcamento: preferencias.orcamento > 0 && dentroDoOrcamento.length === 0,
+    poucosDentroDoOrcamento:
+      preferencias.orcamento > 0 &&
+      dentroDoOrcamento.length > 0 &&
+      dentroDoOrcamento.length < 3,
+    semPlataforma:
+      preferencias.plataforma !== "qualquer" &&
+      compativeis.length === 0,
+    indisponiveis: PRODUTOS.filter((produto) => produto.estoque === false).length
+  };
+}
+
+function renderAssistente(preferencias, opcoes = {}) {
+  const resultados = $("assistantResults");
+  if (!resultados) return;
+
+  state.ultimaRecomendacao = preferencias;
+  const resultado = recomendarProdutos(preferencias);
+  const rotuloUso = ROTULOS_USO[preferencias.uso] || preferencias.uso;
+  const rotuloPlataforma = preferencias.plataforma === "qualquer"
+    ? "qualquer plataforma"
+    : ROTULOS_PLATAFORMA[preferencias.plataforma];
+  const rotuloOrcamento = preferencias.orcamento > 0
+    ? `até ${formatarMoeda(preferencias.orcamento)}`
+    : "sem limite de orçamento";
+  const rotuloPrioridade = ROTULOS_PRIORIDADE[preferencias.prioridade] || preferencias.prioridade;
+
+  let resumo = `Seleção para ${rotuloUso} · ${rotuloPlataforma} · ${rotuloOrcamento}. Prioridade: ${rotuloPrioridade}.`;
+  if (resultado.semDentroDoOrcamento) {
+    resumo += " Nenhum produto ficou dentro do orçamento; mostro as opções mais próximas.";
+  } else if (resultado.poucosDentroDoOrcamento) {
+    const quantidade = resultado.lista.length;
+    resumo += quantidade === 1
+      ? " Só 1 produto ficou dentro do orçamento."
+      : ` Só ${quantidade} produtos ficaram dentro do orçamento.`;
+  }
+  if (resultado.semPlataforma) {
+    resumo += ` Não há item específico para ${ROTULOS_PLATAFORMA[preferencias.plataforma]}; estas são as melhores alternativas.`;
+  }
+
+  const cartoes = resultado.lista.map((item, indice) => {
+    const { produto, percentual, motivos } = item;
+    const imagem = imagensDoProduto(produto)[0] || "";
+    const capa = imagem
+      ? `${emojiHtml(produto.emoji)}<img src="${escapeHtml(imagem)}" alt="" width="88" height="88" loading="lazy" decoding="async" onerror="this.remove();" />`
+      : emojiHtml(produto.emoji);
+    const desconto = Number(produto.desconto) || 0;
+    const seloDesconto = desconto > 0 ? `<span>${desconto}% OFF</span>` : "";
+    const link = produto.estoque === false || isPlaceholder(produto.link)
+      ? ""
+      : `<a class="btn btn--dark btn--sm" href="${escapeHtml(produto.link)}" rel="sponsored noopener noreferrer" data-afiliado="true" data-clique="${hashChave(chaveProduto(produto))}" data-origem="assistente">Comprar <span aria-hidden="true">↗</span></a>`;
+    const motivosHtml = motivos
+      .slice(0, 4)
+      .map((motivo) => `<li>${escapeHtml(motivo)}</li>`)
+      .join("");
+
+    return `<article class="assistant-card" data-recomendado="${escapeHtml(produto.pasta)}">
+      <span class="assistant-rank" aria-hidden="true">${indice + 1}º</span>
+      <div class="assistant-thumb" aria-hidden="true">${capa}</div>
+      <div class="assistant-card-body">
+        <div class="assistant-card-top">
+          <h4>${escapeHtml(nomeResumido(produto))}</h4>
+          <span class="assistant-match">${percentual}% de match</span>
+        </div>
+        <p class="assistant-price">${escapeHtml(produto.preco)} ${seloDesconto}</p>
+        <ul class="assistant-reasons">${motivosHtml}</ul>
+        <div class="assistant-actions">
+          <button class="btn btn--ghost btn--sm" type="button" data-revelar="${escapeHtml(produto.pasta)}">Ver na vitrine</button>
+          ${link}
+        </div>
+      </div>
+    </article>`;
+  }).join("");
+
+  const avisoEstoque = resultado.indisponiveis
+    ? `${resultado.indisponiveis} produto sem estoque ficou fora da recomendação. `
+    : "";
+
+  resultados.hidden = false;
+  resultados.innerHTML = `<div class="assistant-results-head">
+      <div>
+        <span class="tag">Recomendação inteligente</span>
+        <h3>Top ${resultado.lista.length} para você</h3>
+        <p>${escapeHtml(resumo)}</p>
+      </div>
+      <button class="btn btn--ghost btn--sm" type="button" data-reiniciar>Refazer</button>
+    </div>
+    <div class="assistant-cards">${cartoes}</div>
+    <p class="assistant-disclaimer">${escapeHtml(avisoEstoque)}Match calculado com os dados desta vitrine. Confirme preço, estoque, plataforma e garantia no anúncio antes de comprar.</p>`;
+
+  if (opcoes.rolar !== false) {
+    const suave = !window.matchMedia || !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    resultados.scrollIntoView({ behavior: suave ? "smooth" : "auto", block: "start" });
+  }
+}
+
+function revelarProduto(pasta) {
+  if (!pasta) return;
+
+  state.busca = "";
+  state.categoria = "Todos";
+  state.ordem = "destaques";
+
+  const busca = $("search");
+  const ordem = $("sort");
+  if (busca) busca.value = "";
+  if (ordem) ordem.value = "destaques";
+
+  document.querySelectorAll("#chips .chip").forEach((chip) => {
+    chip.setAttribute("aria-pressed", String(chip.dataset.categoria === "Todos"));
+  });
+
+  renderGrid();
+
+  const card = [...document.querySelectorAll("#productGrid .card")]
+    .find((item) => item.dataset.produto === pasta);
+  if (!card) return;
+
+  const suave = !window.matchMedia || !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  card.scrollIntoView({ behavior: suave ? "smooth" : "auto", block: "center" });
+  card.classList.add("card--highlight");
+  window.setTimeout(() => card.classList.remove("card--highlight"), 2800);
+}
+
+function bindAssistente() {
+  const form = $("assistantForm");
+  const resultados = $("assistantResults");
+  if (!form || !resultados) return;
+
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    renderAssistente({
+      uso: $("assistantUse").value,
+      plataforma: $("assistantPlatform").value,
+      orcamento: Number($("assistantBudget").value) || 0,
+      prioridade: $("assistantPriority").value
+    });
+  });
+
+  resultados.addEventListener("click", (event) => {
+    const revelar = event.target.closest("[data-revelar]");
+    if (revelar) {
+      revelarProduto(revelar.dataset.revelar);
+      return;
+    }
+
+    const reiniciar = event.target.closest("[data-reiniciar]");
+    if (reiniciar) {
+      resultados.hidden = true;
+      const suave = !window.matchMedia || !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      form.scrollIntoView({ behavior: suave ? "smooth" : "auto", block: "center" });
+      $("assistantUse").focus({ preventScroll: true });
+    }
+  });
 }
 
 function isPlaceholder(link) {
@@ -830,7 +1396,7 @@ function cardHtml(produto, destaque, prioridade = false) {
       ? "à vista no Pix"
       : "preço de referência";
 
-  return `<article class="card${destaque ? " card--featured" : ""}">
+  return `<article class="card${destaque ? " card--featured" : ""}" data-produto="${escapeHtml(produto.pasta)}">
     <div class="card-media">
       ${mediaHtml(produto, prioridade)}
       ${posicao}
@@ -892,34 +1458,62 @@ function renderChips() {
 }
 
 function produtosFiltrados() {
-  const termo = normalize(state.busca);
+  const analise = analisarBusca(state.busca);
+  const grupos = gruposDaBusca(analise.termos);
+  const porDestaque = (a, b) => (a.destaque || 99) - (b.destaque || 99);
 
   let lista = PRODUTOS.filter((produto) => {
     const combinaCategoria = state.categoria === "Todos" || produto.nicho === state.categoria;
-    const texto = normalize([produto.nome, produto.nicho, produto.descricao, produto.publico].join(" "));
-    const combinaBusca = !termo || texto.includes(termo);
-    return combinaCategoria && combinaBusca;
+    const combinaBusca = !grupos.length || produtoCombinaBusca(produto, grupos);
+    const combinaTipo = !analise.tipo || tipoDoProduto(produto) === analise.tipo;
+    const combinaOrcamento = !analise.orcamento || precoNumero(produto.preco) <= analise.orcamento;
+    return combinaCategoria && combinaBusca && combinaTipo && combinaOrcamento;
   });
 
   if (state.ordem === "menor-preco") {
-    lista = [...lista].sort((a, b) => precoNumero(a.preco) - precoNumero(b.preco));
+    lista = [...lista].sort((a, b) =>
+      precoNumero(a.preco) - precoNumero(b.preco) || porDestaque(a, b)
+    );
+  } else if (state.ordem === "melhor-avaliados") {
+    lista = [...lista].sort((a, b) =>
+      (Number(b.nota) || 0) - (Number(a.nota) || 0) ||
+      (Number(b.avaliacoes) || 0) - (Number(a.avaliacoes) || 0) ||
+      porDestaque(a, b)
+    );
+  } else if (state.ordem === "maior-desconto") {
+    lista = [...lista].sort((a, b) =>
+      (Number(b.desconto) || 0) - (Number(a.desconto) || 0) ||
+      precoNumero(a.preco) - precoNumero(b.preco) ||
+      porDestaque(a, b)
+    );
+  } else if (grupos.length) {
+    lista = [...lista].sort((a, b) =>
+      pontuarBusca(b, grupos) - pontuarBusca(a, grupos) || porDestaque(a, b)
+    );
   } else {
-    lista = [...lista].sort((a, b) => {
-      const destaqueA = a.destaque || 99;
-      const destaqueB = b.destaque || 99;
-      return destaqueA - destaqueB;
-    });
+    lista = [...lista].sort(porDestaque);
   }
 
-  return lista;
+  // Itens sem estoque continuam na vitrine, mas ficam no fim de qualquer ordem.
+  return [...lista].sort(
+    (a, b) => Number(a.estoque === false) - Number(b.estoque === false)
+  );
 }
 
 function renderGrid() {
   const lista = produtosFiltrados();
+  const analise = analisarBusca(state.busca);
+  const temFiltro =
+    Boolean(String(state.busca || "").trim()) ||
+    state.categoria !== "Todos" ||
+    Boolean(analise.orcamento);
 
   $("productGrid").innerHTML = lista.map((produto) => cardHtml(produto, false)).join("");
   $("emptyState").classList.toggle("is-visible", lista.length === 0);
-  $("resultsCount").textContent = `${lista.length} ${lista.length === 1 ? "produto" : "produtos"}`;
+  $("resultsCount").textContent = temFiltro
+    ? `${lista.length} de ${PRODUTOS.length} produtos`
+    : `${PRODUTOS.length} produtos`;
+  atualizarOrcamentoVisivel(analise.orcamento);
 }
 
 function showStatusBanner() {
@@ -1008,6 +1602,23 @@ function bindControls() {
   $("sort").addEventListener("change", (event) => {
     state.ordem = event.target.value;
     renderGrid();
+  });
+
+  $("budgetHint").addEventListener("click", (event) => {
+    if (!event.target.closest("[data-limpar-orcamento]")) return;
+
+    const analise = analisarBusca(state.busca);
+    state.busca = analise.trechoOrcamento
+      ? state.busca
+        .replace(analise.trechoOrcamento, " ")
+        .replace(/\b(reais?|conto|pilas?)\b/gi, " ")
+        .replace(/\s+/g, " ")
+        .trim()
+      : "";
+
+    $("search").value = state.busca;
+    renderGrid();
+    $("search").focus();
   });
 
   $("resetFilters").addEventListener("click", () => {
@@ -1133,6 +1744,9 @@ async function carregarOfertas() {
     state.ofertas = dados.produtos;
     renderTop();
     renderGrid();
+    if (state.ultimaRecomendacao && !$("assistantResults").hidden) {
+      renderAssistente(state.ultimaRecomendacao, { rolar: false });
+    }
   } catch {
     // Sem o arquivo (file://, rede ou primeira publicacao): segue sem extras.
   }
@@ -1145,6 +1759,7 @@ function init() {
   renderTop();
   renderChips();
   bindControls();
+  bindAssistente();
   renderGrid();
   showStatusBanner();
   initContadorVisitas();

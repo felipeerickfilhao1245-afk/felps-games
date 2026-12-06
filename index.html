@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>FELP'S GAMES | Games e Eletrônicos</title>
-  <meta name="description" content="Vitrine independente de games e eletrônicos: controles, headsets, teclados, hubs e acessórios. Prós e links de afiliado do Mercado Livre." />
+  <meta name="description" content="Vitrine independente de games e eletrônicos: controles, headsets, teclados, hubs e acessórios. Prós, assistente de compra e links de afiliado do Mercado Livre." />
   <link rel="canonical" href="https://felpsgames.com.br/" />
   <meta name="google-site-verification" content="eeQdjutNjJ3lwtu9_oy9br5bYPdL4W5iSDOdK4V8MIQ" />
   <meta name="google-adsense-account" content="ca-pub-5428095231521630" />
@@ -64,7 +64,7 @@
   }
   </script>
 
-  <link rel="stylesheet" href="styles.css?v=a4485e44f9" />
+  <link rel="stylesheet" href="styles.css?v=7acdb05914" />
 
   <!--
     ============================================================
@@ -88,7 +88,7 @@
   -->
 
   <script src="assets/produtos/manifest.js?v=f74cccca07" defer></script>
-  <script src="app.js?v=a5f805a799" defer></script>
+  <script src="app.js?v=caac49c666" defer></script>
   <script src="ads.js?v=f6e2549222" defer></script>
 </head>
 
@@ -110,6 +110,7 @@
 
       <nav class="nav" aria-label="Navegação principal">
         <a href="#top3">Destaques</a>
+        <a href="#assistente">Assistente</a>
         <a href="#recomendacoes">Produtos</a>
         <a href="#como-funciona">Como funciona</a>
         <a href="#faq">FAQ</a>
@@ -136,12 +137,13 @@
           <h1>Games e eletrônicos para <em>subir de nível</em>.</h1>
           <p class="hero-lead">
             Controles, headsets, periféricos e acessórios para jogar e trabalhar melhor.
-            Eu comparo opções, mostro os prós e levo você direto ao anúncio no Mercado Livre.
+            Responda 4 perguntas no assistente e receba um top 3 — ou explore a vitrine
+            e compare os prós antes de ir ao Mercado Livre.
           </p>
 
           <div class="hero-actions">
-            <a class="btn btn--dark" href="#recomendacoes">Ver produtos <small>↓</small></a>
-            <a class="btn btn--ghost" href="#como-funciona">Como funciona</a>
+            <a class="btn btn--dark" href="#assistente">Encontrar meu produto <span aria-hidden="true">✦</span></a>
+            <a class="btn btn--ghost" href="#recomendacoes">Ver todos os produtos <small>↓</small></a>
           </div>
 
           <ul class="hero-points">
@@ -197,6 +199,87 @@
       </div>
     </aside>
 
+    <!-- ================= ASSISTENTE DE COMPRA ================= -->
+    <section class="section assistant-section" id="assistente" aria-labelledby="assistantTitle">
+      <div class="wrap">
+        <div class="assistant">
+          <div class="assistant-copy">
+            <p class="eyebrow assistant-eyebrow">Assistente de compra</p>
+            <h2 id="assistantTitle">Quatro respostas. Um top 3 para o seu setup.</h2>
+            <p class="assistant-lead">
+              A recomendação inteligente cruza uso, plataforma, orçamento, nota e desconto
+              dos 20 produtos. Tudo acontece no seu navegador, sem cadastro e sem enviar
+              seus dados para fora.
+            </p>
+            <ul class="assistant-points">
+              <li>Analisa os 20 produtos da vitrine</li>
+              <li>Mostra o motivo de cada escolha</li>
+              <li>Deixa de fora o que está sem estoque</li>
+            </ul>
+          </div>
+
+          <form class="assistant-form" id="assistantForm">
+            <div class="assistant-fields">
+              <label class="assistant-field">
+                <span>Vou usar para</span>
+                <select id="assistantUse" name="uso">
+                  <option value="jogar">Jogar</option>
+                  <option value="trabalho">Trabalhar ou estudar</option>
+                  <option value="musica">Ouvir música e ver vídeos</option>
+                  <option value="mesa">Melhorar a mesa / setup</option>
+                  <option value="celular">Celular e dia a dia</option>
+                </select>
+              </label>
+
+              <label class="assistant-field">
+                <span>Plataforma principal</span>
+                <select id="assistantPlatform" name="plataforma">
+                  <option value="qualquer" selected>Tanto faz</option>
+                  <option value="pc">PC / notebook</option>
+                  <option value="playstation">PlayStation 5</option>
+                  <option value="xbox">Xbox</option>
+                  <option value="celular">Celular / tablet</option>
+                </select>
+              </label>
+
+              <label class="assistant-field">
+                <span>Orçamento</span>
+                <select id="assistantBudget" name="orcamento">
+                  <option value="100">Até R$ 100</option>
+                  <option value="300">Até R$ 300</option>
+                  <option value="700">Até R$ 700</option>
+                  <option value="1500">Até R$ 1.500</option>
+                  <option value="4000">Até R$ 4.000</option>
+                  <option value="7000">Até R$ 7.000</option>
+                  <option value="0" selected>Sem limite</option>
+                </select>
+              </label>
+
+              <label class="assistant-field">
+                <span>Prioridade</span>
+                <select id="assistantPriority" name="prioridade">
+                  <option value="custo" selected>Custo-benefício</option>
+                  <option value="nota">Melhor nota</option>
+                  <option value="desconto">Maior desconto</option>
+                  <option value="frete">Frete grátis / envio Full</option>
+                </select>
+              </label>
+            </div>
+
+            <button class="btn btn--dark btn--block assistant-submit" type="submit">
+              <span aria-hidden="true">✦</span> Montar meu top 3
+            </button>
+            <p class="assistant-note">
+              Sugestão automática baseada nos dados da vitrine. Confirme preço, estoque
+              e compatibilidade no anúncio antes de comprar.
+            </p>
+          </form>
+        </div>
+
+        <div class="assistant-results" id="assistantResults" aria-live="polite" hidden></div>
+      </div>
+    </section>
+
     <!-- ================= TOP 3 ================= -->
     <section class="section" id="top3" aria-labelledby="top3Title">
       <div class="wrap">
@@ -249,6 +332,8 @@
               <select id="sort">
                 <option value="destaques">Destaques</option>
                 <option value="menor-preco">Menor preço</option>
+                <option value="melhor-avaliados">Melhor avaliados</option>
+                <option value="maior-desconto">Maior desconto</option>
               </select>
             </label>
           </div>
@@ -258,6 +343,7 @@
 
         <div class="results-info">
           <span id="resultsCount" aria-live="polite">20 produtos</span>
+          <span class="budget-hint" id="budgetHint" hidden></span>
           <span class="pill-note"><span class="dot" aria-hidden="true"></span> Preços de referência</span>
         </div>
 
@@ -336,6 +422,11 @@
           </details>
 
           <details>
+            <summary>Como o assistente de compra funciona?</summary>
+            <p>Ele é uma recomendação automática que roda no seu navegador: cruza uso, plataforma, orçamento, nota, desconto e envio dos produtos para montar um top 3 com justificativas. Não é um chatbot, não usa IA generativa e não envia suas respostas para nenhum serviço externo. A sugestão é um ponto de partida; confirme sempre os dados no anúncio.</p>
+          </details>
+
+          <details>
             <summary>Os links são de afiliado?</summary>
             <p>Sim. Quando você compra por um link desta página, posso receber uma comissão do Mercado Livre. O preço para você não muda.</p>
           </details>
@@ -390,6 +481,7 @@
         </div>
         <div class="footer-links">
           <a href="#top3">Destaques</a>
+          <a href="#assistente">Assistente</a>
           <a href="#recomendacoes">Produtos</a>
           <a href="#como-funciona">Como funciona</a>
           <a href="#faq">FAQ</a>
