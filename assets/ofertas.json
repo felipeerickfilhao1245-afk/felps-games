@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-07T09:00:31.579Z",
+  "atualizado": "2026-12-07T12:00:29.711Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 49.5,
@@ -156,13 +156,13 @@
       "noMenorPreco": false
     },
     "controle-microsoft-wireless-carbon-black-para-xbox-series-x-s-e-pc": {
-      "preco": 338.34,
-      "desconto": 32,
+      "preco": 379.9,
+      "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
-      "outrosMeios": 388.9,
+      "outrosMeios": null,
       "semJuros": false,
-      "noPix": true,
+      "noPix": false,
       "cupom": null,
       "menor30d": 336.52,
       "menor30dEm": "2026-12-01",
@@ -170,7 +170,7 @@
       "noMenorPreco": false
     },
     "console-digital-sony-playstation-5-ps5-slim-2-jogos-astro-bot-e-gt7-branco-825": {
-      "preco": 6107,
+      "preco": 5900,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
