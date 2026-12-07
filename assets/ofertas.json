@@ -1,14 +1,14 @@
 {
-  "atualizado": "2026-12-07T15:00:33.715Z",
+  "atualizado": "2026-12-07T18:00:39.124Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
-      "preco": 49.5,
-      "desconto": 56,
+      "preco": 56.9,
+      "desconto": 50,
       "freteGratis": true,
       "freteNota": null,
-      "outrosMeios": 56.9,
+      "outrosMeios": null,
       "semJuros": false,
-      "noPix": true,
+      "noPix": false,
       "cupom": null,
       "menor30d": 49.5,
       "menor30dEm": "2026-12-06",
@@ -30,13 +30,13 @@
       "noMenorPreco": false
     },
     "grand-theft-auto-vi-playstation-5": {
-      "preco": 698,
-      "desconto": 0,
+      "preco": 418.41,
+      "desconto": 18,
       "freteGratis": true,
       "freteNota": null,
-      "outrosMeios": null,
+      "outrosMeios": 449.9,
       "semJuros": true,
-      "noPix": false,
+      "noPix": true,
       "cupom": null,
       "menor30d": 418.41,
       "menor30dEm": "2026-12-01",
@@ -86,7 +86,7 @@
       "noMenorPreco": false
     },
     "caixa-de-som-bluetooth-portatil": {
-      "preco": 469.9,
+      "preco": 489,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
@@ -156,13 +156,13 @@
       "noMenorPreco": false
     },
     "controle-microsoft-wireless-carbon-black-para-xbox-series-x-s-e-pc": {
-      "preco": 379.9,
-      "desconto": 0,
+      "preco": 338.34,
+      "desconto": 32,
       "freteGratis": true,
       "freteNota": null,
-      "outrosMeios": null,
+      "outrosMeios": 388.9,
       "semJuros": false,
-      "noPix": false,
+      "noPix": true,
       "cupom": null,
       "menor30d": 336.52,
       "menor30dEm": "2026-12-01",
