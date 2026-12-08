@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-08T09:00:32.278Z",
+  "atualizado": "2026-12-08T15:00:32.172Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 56.9,
@@ -212,7 +212,7 @@
       "noMenorPreco": false
     },
     "ssd-kingston-nv3-1-tb-m2-nvme-pcie-4-0-x4-para-pc-e-ps5": {
-      "preco": 1165,
+      "preco": 1115,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
@@ -220,8 +220,8 @@
       "semJuros": false,
       "noPix": false,
       "cupom": null,
-      "menor30d": 1165,
-      "menor30dEm": "2026-12-01",
+      "menor30d": 1115,
+      "menor30dEm": "2026-12-08",
       "diasHistorico": 6,
       "noMenorPreco": false
     },
