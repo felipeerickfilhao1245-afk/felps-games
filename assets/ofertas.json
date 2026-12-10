@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-10T03:00:35.724Z",
+  "atualizado": "2026-12-10T09:00:36.532Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 56.9,
@@ -30,18 +30,18 @@
       "noMenorPreco": true
     },
     "grand-theft-auto-vi-playstation-5": {
-      "preco": 676.31,
-      "desconto": 11,
+      "preco": 418.41,
+      "desconto": 18,
       "freteGratis": true,
       "freteNota": null,
-      "outrosMeios": null,
+      "outrosMeios": 449.9,
       "semJuros": true,
-      "noPix": false,
+      "noPix": true,
       "cupom": null,
       "menor30d": 418.41,
       "menor30dEm": "2026-12-01",
       "diasHistorico": 8,
-      "noMenorPreco": false
+      "noMenorPreco": true
     },
     "grand-theft-auto-vi-ultimate-edition-xbox-series-x-s": {
       "preco": 549.9,
@@ -156,8 +156,8 @@
       "noMenorPreco": true
     },
     "controle-microsoft-wireless-carbon-black-para-xbox-series-x-s-e-pc": {
-      "preco": 388.9,
-      "desconto": 22,
+      "preco": 408.9,
+      "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
