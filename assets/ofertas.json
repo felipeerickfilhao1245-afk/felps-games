@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-11T15:00:32.760Z",
+  "atualizado": "2026-12-11T18:00:33.473Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 57.9,
@@ -114,8 +114,8 @@
       "noMenorPreco": true
     },
     "jogo-gta-5-ps5-grand-theft-auto-v-ps5-midia-fisica": {
-      "preco": 163,
-      "desconto": 0,
+      "preco": 155.96,
+      "desconto": 21,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
@@ -240,13 +240,13 @@
       "noMenorPreco": true
     },
     "cadeira-gamer-e-escritorio-x-ray-fit-com-led-rgb-ergonomica-cor-preta-couro-sintetico": {
-      "preco": 622.9,
-      "desconto": 37,
+      "preco": 591.75,
+      "desconto": 40,
       "freteGratis": true,
       "freteNota": null,
-      "outrosMeios": null,
+      "outrosMeios": 622.9,
       "semJuros": false,
-      "noPix": false,
+      "noPix": true,
       "cupom": null,
       "menor30d": 250.9,
       "menor30dEm": "2026-12-08",
