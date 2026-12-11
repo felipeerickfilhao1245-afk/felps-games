@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-11T18:00:33.473Z",
+  "atualizado": "2026-12-11T21:00:33.542Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 57.9,
@@ -30,18 +30,18 @@
       "noMenorPreco": true
     },
     "grand-theft-auto-vi-playstation-5": {
-      "preco": 418.41,
-      "desconto": 18,
+      "preco": 499,
+      "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
-      "outrosMeios": 449.9,
-      "semJuros": true,
-      "noPix": true,
+      "outrosMeios": null,
+      "semJuros": false,
+      "noPix": false,
       "cupom": null,
       "menor30d": 418.41,
       "menor30dEm": "2026-12-01",
       "diasHistorico": 9,
-      "noMenorPreco": true
+      "noMenorPreco": false
     },
     "grand-theft-auto-vi-ultimate-edition-xbox-series-x-s": {
       "preco": 549.9,
@@ -142,9 +142,9 @@
       "noMenorPreco": true
     },
     "fone-de-ouvido-gamer-in-ear-vellon-tws-bluetooth-5-0": {
-      "preco": 78.9,
-      "desconto": 0,
-      "freteGratis": false,
+      "preco": 38.9,
+      "desconto": 50,
+      "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
       "semJuros": false,
@@ -153,15 +153,15 @@
       "menor30d": 38.9,
       "menor30dEm": "2026-12-01",
       "diasHistorico": 9,
-      "noMenorPreco": false
+      "noMenorPreco": true
     },
     "controle-microsoft-wireless-carbon-black-para-xbox-series-x-s-e-pc": {
-      "preco": 388.9,
-      "desconto": 22,
+      "preco": 405,
+      "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
-      "semJuros": false,
+      "semJuros": true,
       "noPix": false,
       "cupom": null,
       "menor30d": 336.52,
