@@ -1,9 +1,9 @@
 {
-  "atualizado": "2026-12-11T00:00:34.554Z",
+  "atualizado": "2026-12-11T03:00:42.108Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
-      "preco": 56.9,
-      "desconto": 50,
+      "preco": 57.9,
+      "desconto": 49,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
@@ -16,8 +16,8 @@
       "noMenorPreco": false
     },
     "headset-gamer-com-microfone": {
-      "preco": 94.73,
-      "desconto": 26,
+      "preco": 99.19,
+      "desconto": 16,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
@@ -27,21 +27,21 @@
       "menor30d": 94.73,
       "menor30dEm": "2026-12-01",
       "diasHistorico": 9,
-      "noMenorPreco": true
+      "noMenorPreco": false
     },
     "grand-theft-auto-vi-playstation-5": {
-      "preco": 418.41,
-      "desconto": 18,
+      "preco": 698,
+      "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
-      "outrosMeios": 449.9,
+      "outrosMeios": null,
       "semJuros": true,
-      "noPix": true,
+      "noPix": false,
       "cupom": null,
       "menor30d": 418.41,
       "menor30dEm": "2026-12-01",
       "diasHistorico": 9,
-      "noMenorPreco": true
+      "noMenorPreco": false
     },
     "grand-theft-auto-vi-ultimate-edition-xbox-series-x-s": {
       "preco": 549.9,
@@ -114,13 +114,13 @@
       "noMenorPreco": true
     },
     "jogo-gta-5-ps5-grand-theft-auto-v-ps5-midia-fisica": {
-      "preco": 161.49,
-      "desconto": 10,
+      "preco": 155.96,
+      "desconto": 21,
       "freteGratis": true,
       "freteNota": null,
-      "outrosMeios": 169.99,
+      "outrosMeios": null,
       "semJuros": false,
-      "noPix": true,
+      "noPix": false,
       "cupom": null,
       "menor30d": 152,
       "menor30dEm": "2026-12-03",
@@ -156,8 +156,8 @@
       "noMenorPreco": true
     },
     "controle-microsoft-wireless-carbon-black-para-xbox-series-x-s-e-pc": {
-      "preco": 361.9,
-      "desconto": 34,
+      "preco": 388.9,
+      "desconto": 22,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
@@ -170,12 +170,12 @@
       "noMenorPreco": false
     },
     "console-digital-sony-playstation-5-ps5-slim-2-jogos-astro-bot-e-gt7-branco-825": {
-      "preco": 6000,
+      "preco": 6899,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
-      "semJuros": false,
+      "semJuros": true,
       "noPix": false,
       "cupom": null,
       "menor30d": 5700,
@@ -240,8 +240,8 @@
       "noMenorPreco": true
     },
     "cadeira-gamer-e-escritorio-x-ray-fit-com-led-rgb-ergonomica-cor-preta-couro-sintetico": {
-      "preco": 634.9,
-      "desconto": 36,
+      "preco": 622.9,
+      "desconto": 37,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
