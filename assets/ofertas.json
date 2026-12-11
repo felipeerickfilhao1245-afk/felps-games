@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-11T03:00:42.108Z",
+  "atualizado": "2026-12-11T09:00:33.517Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 57.9,
@@ -16,8 +16,8 @@
       "noMenorPreco": false
     },
     "headset-gamer-com-microfone": {
-      "preco": 99.19,
-      "desconto": 16,
+      "preco": 94.73,
+      "desconto": 26,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
@@ -27,21 +27,21 @@
       "menor30d": 94.73,
       "menor30dEm": "2026-12-01",
       "diasHistorico": 9,
-      "noMenorPreco": false
+      "noMenorPreco": true
     },
     "grand-theft-auto-vi-playstation-5": {
-      "preco": 698,
-      "desconto": 0,
+      "preco": 418.41,
+      "desconto": 18,
       "freteGratis": true,
       "freteNota": null,
-      "outrosMeios": null,
+      "outrosMeios": 449.9,
       "semJuros": true,
-      "noPix": false,
+      "noPix": true,
       "cupom": null,
       "menor30d": 418.41,
       "menor30dEm": "2026-12-01",
       "diasHistorico": 9,
-      "noMenorPreco": false
+      "noMenorPreco": true
     },
     "grand-theft-auto-vi-ultimate-edition-xbox-series-x-s": {
       "preco": 549.9,
@@ -170,12 +170,12 @@
       "noMenorPreco": false
     },
     "console-digital-sony-playstation-5-ps5-slim-2-jogos-astro-bot-e-gt7-branco-825": {
-      "preco": 6899,
+      "preco": 6000,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
-      "semJuros": true,
+      "semJuros": false,
       "noPix": false,
       "cupom": null,
       "menor30d": 5700,
