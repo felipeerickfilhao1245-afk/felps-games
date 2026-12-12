@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-12T00:00:30.287Z",
+  "atualizado": "2026-12-12T03:00:35.101Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 57.9,
@@ -30,18 +30,18 @@
       "noMenorPreco": true
     },
     "grand-theft-auto-vi-playstation-5": {
-      "preco": 499,
-      "desconto": 0,
+      "preco": 418.41,
+      "desconto": 18,
       "freteGratis": true,
       "freteNota": null,
-      "outrosMeios": null,
-      "semJuros": false,
-      "noPix": false,
+      "outrosMeios": 449.9,
+      "semJuros": true,
+      "noPix": true,
       "cupom": null,
       "menor30d": 418.41,
       "menor30dEm": "2026-12-01",
       "diasHistorico": 10,
-      "noMenorPreco": false
+      "noMenorPreco": true
     },
     "grand-theft-auto-vi-ultimate-edition-xbox-series-x-s": {
       "preco": 549.9,
@@ -114,18 +114,18 @@
       "noMenorPreco": true
     },
     "jogo-gta-5-ps5-grand-theft-auto-v-ps5-midia-fisica": {
-      "preco": 155.96,
-      "desconto": 21,
+      "preco": 129,
+      "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
       "semJuros": false,
       "noPix": false,
       "cupom": null,
-      "menor30d": 152,
-      "menor30dEm": "2026-12-03",
+      "menor30d": 129,
+      "menor30dEm": "2026-12-12",
       "diasHistorico": 10,
-      "noMenorPreco": false
+      "noMenorPreco": true
     },
     "extensao-filtro-linha-turbo-pd-regua-5-tomadas-usb-c-inducao": {
       "preco": 72.25,
@@ -156,12 +156,12 @@
       "noMenorPreco": true
     },
     "controle-microsoft-wireless-carbon-black-para-xbox-series-x-s-e-pc": {
-      "preco": 405,
-      "desconto": 0,
+      "preco": 379,
+      "desconto": 36,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
-      "semJuros": true,
+      "semJuros": false,
       "noPix": false,
       "cupom": null,
       "menor30d": 336.52,
@@ -240,11 +240,11 @@
       "noMenorPreco": true
     },
     "cadeira-gamer-e-escritorio-x-ray-fit-com-led-rgb-ergonomica-cor-preta-couro-sintetico": {
-      "preco": 591.75,
-      "desconto": 40,
+      "preco": 603.15,
+      "desconto": 39,
       "freteGratis": true,
       "freteNota": null,
-      "outrosMeios": 622.9,
+      "outrosMeios": 634.9,
       "semJuros": false,
       "noPix": true,
       "cupom": null,
