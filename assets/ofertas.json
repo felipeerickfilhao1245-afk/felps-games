@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-12T03:00:35.101Z",
+  "atualizado": "2026-12-12T09:00:30.821Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 57.9,
@@ -114,7 +114,7 @@
       "noMenorPreco": true
     },
     "jogo-gta-5-ps5-grand-theft-auto-v-ps5-midia-fisica": {
-      "preco": 129,
+      "preco": 163,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
@@ -125,7 +125,7 @@
       "menor30d": 129,
       "menor30dEm": "2026-12-12",
       "diasHistorico": 10,
-      "noMenorPreco": true
+      "noMenorPreco": false
     },
     "extensao-filtro-linha-turbo-pd-regua-5-tomadas-usb-c-inducao": {
       "preco": 72.25,
@@ -180,7 +180,7 @@
       "cupom": null,
       "menor30d": 5700,
       "menor30dEm": "2026-12-02",
-      "diasHistorico": 9,
+      "diasHistorico": 10,
       "noMenorPreco": false
     },
     "console-xbox-series-s-512gb-branco-rrs-00006-branco": {
