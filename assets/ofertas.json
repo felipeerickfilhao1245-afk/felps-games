@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-13T18:00:31.888Z",
+  "atualizado": "2026-12-13T21:00:32.908Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 57.9,
@@ -30,18 +30,18 @@
       "noMenorPreco": true
     },
     "grand-theft-auto-vi-playstation-5": {
-      "preco": 418.41,
-      "desconto": 18,
+      "preco": 199,
+      "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
-      "outrosMeios": 449.9,
+      "outrosMeios": null,
       "semJuros": true,
-      "noPix": true,
+      "noPix": false,
       "cupom": null,
-      "menor30d": 250,
+      "menor30d": 199,
       "menor30dEm": "2026-12-13",
       "diasHistorico": 11,
-      "noMenorPreco": false
+      "noMenorPreco": true
     },
     "grand-theft-auto-vi-ultimate-edition-xbox-series-x-s": {
       "preco": 549.9,
