@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-13T00:00:31.514Z",
+  "atualizado": "2026-12-13T03:00:35.872Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 57.9,
@@ -30,16 +30,16 @@
       "noMenorPreco": true
     },
     "grand-theft-auto-vi-playstation-5": {
-      "preco": 418.41,
-      "desconto": 18,
+      "preco": 250,
+      "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
-      "outrosMeios": 449.9,
-      "semJuros": true,
-      "noPix": true,
+      "outrosMeios": null,
+      "semJuros": false,
+      "noPix": false,
       "cupom": null,
-      "menor30d": 418.41,
-      "menor30dEm": "2026-12-01",
+      "menor30d": 250,
+      "menor30dEm": "2026-12-13",
       "diasHistorico": 11,
       "noMenorPreco": true
     },
@@ -100,22 +100,22 @@
       "noMenorPreco": false
     },
     "suporte-monitor-preto-pc-gamer-base-informatica-prateleira": {
-      "preco": 76.9,
-      "desconto": 35,
+      "preco": 76,
+      "desconto": 36,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
       "semJuros": false,
       "noPix": false,
       "cupom": null,
-      "menor30d": 76.9,
-      "menor30dEm": "2026-12-01",
+      "menor30d": 76,
+      "menor30dEm": "2026-12-13",
       "diasHistorico": 11,
       "noMenorPreco": true
     },
     "jogo-gta-5-ps5-grand-theft-auto-v-ps5-midia-fisica": {
-      "preco": 163,
-      "desconto": 0,
+      "preco": 155.96,
+      "desconto": 21,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
@@ -156,12 +156,12 @@
       "noMenorPreco": false
     },
     "controle-microsoft-wireless-carbon-black-para-xbox-series-x-s-e-pc": {
-      "preco": 429,
+      "preco": 405,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
-      "semJuros": false,
+      "semJuros": true,
       "noPix": false,
       "cupom": null,
       "menor30d": 336.52,
@@ -198,7 +198,7 @@
       "noMenorPreco": true
     },
     "carregador-turbo-40w-para-iphone-11-12-13-14-pro-max-usb-branco": {
-      "preco": 39.9,
+      "preco": 39.99,
       "desconto": 20,
       "freteGratis": true,
       "freteNota": null,
@@ -209,7 +209,7 @@
       "menor30d": 39.9,
       "menor30dEm": "2026-12-03",
       "diasHistorico": 11,
-      "noMenorPreco": true
+      "noMenorPreco": false
     },
     "ssd-kingston-nv3-1-tb-m2-nvme-pcie-4-0-x4-para-pc-e-ps5": {
       "preco": 1115,
