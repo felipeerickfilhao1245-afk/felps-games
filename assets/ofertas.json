@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-14T09:00:31.587Z",
+  "atualizado": "2026-12-14T12:00:30.883Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 57.9,
@@ -58,16 +58,16 @@
       "noMenorPreco": true
     },
     "kit-teclado-e-mouse-gamer-rgb-usb-com-iluminacao-led-layout-abnt2-bk-g55": {
-      "preco": 58.99,
-      "desconto": 25,
+      "preco": 57.22,
+      "desconto": 27,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
       "semJuros": false,
       "noPix": false,
       "cupom": null,
-      "menor30d": 58.99,
-      "menor30dEm": "2026-12-01",
+      "menor30d": 57.22,
+      "menor30dEm": "2026-12-14",
       "diasHistorico": 12,
       "noMenorPreco": true
     },
