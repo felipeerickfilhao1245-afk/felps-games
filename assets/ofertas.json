@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-14T12:00:30.883Z",
+  "atualizado": "2026-12-14T15:00:31.606Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 57.9,
@@ -86,12 +86,12 @@
       "noMenorPreco": false
     },
     "caixa-de-som-bluetooth-portatil": {
-      "preco": 549,
+      "preco": 489,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
-      "semJuros": true,
+      "semJuros": false,
       "noPix": false,
       "cupom": null,
       "menor30d": 446.4,
