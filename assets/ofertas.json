@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-16T15:00:39.725Z",
+  "atualizado": "2026-12-16T18:00:33.918Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 57.9,
@@ -16,8 +16,8 @@
       "noMenorPreco": false
     },
     "headset-gamer-com-microfone": {
-      "preco": 94.73,
-      "desconto": 26,
+      "preco": 107.9,
+      "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
@@ -27,7 +27,7 @@
       "menor30d": 94.73,
       "menor30dEm": "2026-12-01",
       "diasHistorico": 14,
-      "noMenorPreco": true
+      "noMenorPreco": false
     },
     "grand-theft-auto-vi-playstation-5": {
       "preco": 599.9,
