@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-17T00:00:34.722Z",
+  "atualizado": "2026-12-17T03:00:32.843Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 57.9,
@@ -30,12 +30,12 @@
       "noMenorPreco": false
     },
     "grand-theft-auto-vi-playstation-5": {
-      "preco": 590,
+      "preco": 639,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
-      "semJuros": true,
+      "semJuros": false,
       "noPix": false,
       "cupom": null,
       "menor30d": 199,
@@ -170,7 +170,7 @@
       "noMenorPreco": false
     },
     "console-digital-sony-playstation-5-ps5-slim-2-jogos-astro-bot-e-gt7-branco-825": {
-      "preco": 5900,
+      "preco": 5841,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
