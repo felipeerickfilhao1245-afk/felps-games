@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-18T03:00:32.544Z",
+  "atualizado": "2026-12-18T15:00:35.024Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 57.9,
@@ -30,7 +30,7 @@
       "noMenorPreco": false
     },
     "grand-theft-auto-vi-playstation-5": {
-      "preco": 669,
+      "preco": 389.99,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
@@ -58,16 +58,16 @@
       "noMenorPreco": true
     },
     "kit-teclado-e-mouse-gamer-rgb-usb-com-iluminacao-led-layout-abnt2-bk-g55": {
-      "preco": 57.22,
-      "desconto": 27,
+      "preco": 55.94,
+      "desconto": 29,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
       "semJuros": false,
       "noPix": false,
       "cupom": null,
-      "menor30d": 57.22,
-      "menor30dEm": "2026-12-14",
+      "menor30d": 55.94,
+      "menor30dEm": "2026-12-18",
       "diasHistorico": 16,
       "noMenorPreco": true
     },
@@ -240,11 +240,11 @@
       "noMenorPreco": true
     },
     "cadeira-gamer-e-escritorio-x-ray-fit-com-led-rgb-ergonomica-cor-preta-couro-sintetico": {
-      "preco": 590.46,
-      "desconto": 40,
+      "preco": 576.53,
+      "desconto": 42,
       "freteGratis": true,
       "freteNota": null,
-      "outrosMeios": 634.9,
+      "outrosMeios": 619.93,
       "semJuros": false,
       "noPix": true,
       "cupom": null,
