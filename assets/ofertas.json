@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-21T12:00:42.722Z",
+  "atualizado": "2026-12-21T15:00:34.990Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 58.9,
@@ -16,7 +16,7 @@
       "noMenorPreco": false
     },
     "headset-gamer-com-microfone": {
-      "preco": 107.9,
+      "preco": 109,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
@@ -30,13 +30,13 @@
       "noMenorPreco": false
     },
     "grand-theft-auto-vi-playstation-5": {
-      "preco": 559.9,
-      "desconto": 0,
+      "preco": 417.57,
+      "desconto": 7,
       "freteGratis": true,
       "freteNota": null,
-      "outrosMeios": null,
+      "outrosMeios": 449,
       "semJuros": true,
-      "noPix": false,
+      "noPix": true,
       "cupom": null,
       "menor30d": 199,
       "menor30dEm": "2026-12-13",
@@ -86,12 +86,12 @@
       "noMenorPreco": false
     },
     "caixa-de-som-bluetooth-portatil": {
-      "preco": 550,
+      "preco": 489,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
-      "semJuros": true,
+      "semJuros": false,
       "noPix": false,
       "cupom": null,
       "menor30d": 446.4,
