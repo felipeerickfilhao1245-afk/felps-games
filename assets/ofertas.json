@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-21T15:00:34.990Z",
+  "atualizado": "2026-12-21T18:00:33.298Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 58.9,
@@ -16,7 +16,7 @@
       "noMenorPreco": false
     },
     "headset-gamer-com-microfone": {
-      "preco": 109,
+      "preco": 107.9,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
@@ -226,8 +226,8 @@
       "noMenorPreco": false
     },
     "adaptador-hub-usb-c-8-em-1-pdo-cabo-tipo-c-hdmi-4k-rj45-ethernet-leitor-de-cartao": {
-      "preco": 46.42,
-      "desconto": 33,
+      "preco": 65.9,
+      "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
@@ -237,7 +237,7 @@
       "menor30d": 46.42,
       "menor30dEm": "2026-12-10",
       "diasHistorico": 19,
-      "noMenorPreco": true
+      "noMenorPreco": false
     },
     "cadeira-gamer-e-escritorio-x-ray-fit-com-led-rgb-ergonomica-cor-preta-couro-sintetico": {
       "preco": 649.93,
