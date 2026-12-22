@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-22T18:00:33.228Z",
+  "atualizado": "2026-12-22T21:00:33.582Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 59.9,
@@ -30,12 +30,12 @@
       "noMenorPreco": false
     },
     "grand-theft-auto-vi-playstation-5": {
-      "preco": 664.05,
-      "desconto": 5,
+      "preco": 550,
+      "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
-      "semJuros": true,
+      "semJuros": false,
       "noPix": false,
       "cupom": null,
       "menor30d": 199,
@@ -44,7 +44,7 @@
       "noMenorPreco": false
     },
     "grand-theft-auto-vi-ultimate-edition-xbox-series-x-s": {
-      "preco": 409.9,
+      "preco": 549.9,
       "desconto": 0,
       "freteGratis": false,
       "freteNota": null,
@@ -55,7 +55,7 @@
       "menor30d": 409.9,
       "menor30dEm": "2026-12-22",
       "diasHistorico": 20,
-      "noMenorPreco": true
+      "noMenorPreco": false
     },
     "kit-teclado-e-mouse-gamer-rgb-usb-com-iluminacao-led-layout-abnt2-bk-g55": {
       "preco": 55.94,
@@ -240,12 +240,12 @@
       "noMenorPreco": true
     },
     "cadeira-gamer-e-escritorio-x-ray-fit-com-led-rgb-ergonomica-cor-preta-couro-sintetico": {
-      "preco": 693.8,
-      "desconto": 30,
+      "preco": 338.99,
+      "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
-      "semJuros": false,
+      "semJuros": true,
       "noPix": false,
       "cupom": null,
       "menor30d": 250.9,
