@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-23T12:00:35.928Z",
+  "atualizado": "2026-12-23T15:00:36.385Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 59.9,
@@ -30,12 +30,12 @@
       "noMenorPreco": false
     },
     "grand-theft-auto-vi-playstation-5": {
-      "preco": 698,
-      "desconto": 0,
+      "preco": 664.05,
+      "desconto": 5,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
-      "semJuros": true,
+      "semJuros": false,
       "noPix": false,
       "cupom": null,
       "menor30d": 199,
@@ -142,9 +142,9 @@
       "noMenorPreco": true
     },
     "fone-de-ouvido-gamer-in-ear-vellon-tws-bluetooth-5-0": {
-      "preco": 38.9,
-      "desconto": 50,
-      "freteGratis": true,
+      "preco": 78.9,
+      "desconto": 0,
+      "freteGratis": false,
       "freteNota": null,
       "outrosMeios": null,
       "semJuros": false,
@@ -153,7 +153,7 @@
       "menor30d": 38.9,
       "menor30dEm": "2026-12-01",
       "diasHistorico": 21,
-      "noMenorPreco": true
+      "noMenorPreco": false
     },
     "controle-microsoft-wireless-carbon-black-para-xbox-series-x-s-e-pc": {
       "preco": 370.78,
