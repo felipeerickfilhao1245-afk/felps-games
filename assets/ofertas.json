@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-24T00:00:31.230Z",
+  "atualizado": "2026-12-24T03:00:33.168Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 59.9,
@@ -30,12 +30,12 @@
       "noMenorPreco": false
     },
     "grand-theft-auto-vi-playstation-5": {
-      "preco": 664.05,
-      "desconto": 5,
+      "preco": 300,
+      "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
-      "semJuros": false,
+      "semJuros": true,
       "noPix": false,
       "cupom": null,
       "menor30d": 199,
@@ -156,8 +156,8 @@
       "noMenorPreco": false
     },
     "controle-microsoft-wireless-carbon-black-para-xbox-series-x-s-e-pc": {
-      "preco": 416.97,
-      "desconto": 21,
+      "preco": 414.9,
+      "desconto": 17,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
@@ -268,8 +268,8 @@
       "noMenorPreco": false
     },
     "2-analogico-magnetico-tmr-melhor-q-hall-effect-controle-ps5": {
-      "preco": 37.59,
-      "desconto": 49,
+      "preco": 52.37,
+      "desconto": 29,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
@@ -279,7 +279,7 @@
       "menor30d": 37.59,
       "menor30dEm": "2026-12-04",
       "diasHistorico": 22,
-      "noMenorPreco": true
+      "noMenorPreco": false
     }
   }
 }
