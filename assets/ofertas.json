@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-24T15:00:30.612Z",
+  "atualizado": "2026-12-24T18:00:30.825Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 59.9,
@@ -240,13 +240,13 @@
       "noMenorPreco": true
     },
     "cadeira-gamer-e-escritorio-x-ray-fit-com-led-rgb-ergonomica-cor-preta-couro-sintetico": {
-      "preco": 639.99,
-      "desconto": 35,
+      "preco": 588.79,
+      "desconto": 41,
       "freteGratis": true,
       "freteNota": null,
-      "outrosMeios": null,
+      "outrosMeios": 639.99,
       "semJuros": false,
-      "noPix": false,
+      "noPix": true,
       "cupom": null,
       "menor30d": 250.9,
       "menor30dEm": "2026-12-08",
