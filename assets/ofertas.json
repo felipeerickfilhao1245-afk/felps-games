@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-25T00:00:28.660Z",
+  "atualizado": "2026-12-25T09:00:33.016Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 59.9,
@@ -114,8 +114,8 @@
       "noMenorPreco": true
     },
     "jogo-gta-5-ps5-grand-theft-auto-v-ps5-midia-fisica": {
-      "preco": 169.99,
-      "desconto": 5,
+      "preco": 129,
+      "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
@@ -125,7 +125,7 @@
       "menor30d": 129,
       "menor30dEm": "2026-12-12",
       "diasHistorico": 23,
-      "noMenorPreco": false
+      "noMenorPreco": true
     },
     "extensao-filtro-linha-turbo-pd-regua-5-tomadas-usb-c-inducao": {
       "preco": 72.25,
