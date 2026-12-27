@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-27T00:00:30.629Z",
+  "atualizado": "2026-12-27T03:00:32.888Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 59.9,
@@ -86,12 +86,12 @@
       "noMenorPreco": false
     },
     "caixa-de-som-bluetooth-portatil": {
-      "preco": 529,
+      "preco": 550,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
-      "semJuros": false,
+      "semJuros": true,
       "noPix": false,
       "cupom": null,
       "menor30d": 446.4,
@@ -170,7 +170,7 @@
       "noMenorPreco": false
     },
     "console-digital-sony-playstation-5-ps5-slim-2-jogos-astro-bot-e-gt7-branco-825": {
-      "preco": 6107,
+      "preco": 5841,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
@@ -240,11 +240,11 @@
       "noMenorPreco": true
     },
     "cadeira-gamer-e-escritorio-x-ray-fit-com-led-rgb-ergonomica-cor-preta-couro-sintetico": {
-      "preco": 588.79,
-      "desconto": 41,
+      "preco": 579.54,
+      "desconto": 42,
       "freteGratis": true,
       "freteNota": null,
-      "outrosMeios": 639.99,
+      "outrosMeios": 629.93,
       "semJuros": false,
       "noPix": true,
       "cupom": null,

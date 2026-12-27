@@ -29,7 +29,7 @@ const CONFIG = {
   logo: "assets/logo-controle-natal.svg?v=faa45dc327",
   subtitulo: "Games & Eletrônicos",
   bio: "Controles, headsets, periféricos e acessórios para montar seu setup. Analiso especificações antes de recomendar.",
-  atualizado: "2026-12-26",
+  atualizado: "2026-12-27",
   dadosConfirmados: true
 };
 
@@ -207,7 +207,7 @@ const PRODUTOS = [
     emoji: "🔊",
     imagem: "",
     link: "https://meli.la/1K3Wtax",
-    preco: "R$ 529,00",
+    preco: "R$ 550,00",
     nota: 4.8,
     avaliacoes: 42546,
     estoque: true,
@@ -350,7 +350,7 @@ const PRODUTOS = [
     emoji: "🎮",
     imagem: "",
     link: "https://meli.la/1vo3q2Q",
-    preco: "R$ 6.107,00",
+    preco: "R$ 5.841,00",
     nota: 4.9,
     avaliacoes: 25,
     estoque: true,
@@ -469,9 +469,9 @@ const PRODUTOS = [
     emoji: "🪑",
     imagem: "",
     link: "https://meli.la/1ZnsWrk",
-    preco: "R$ 588,79",
+    preco: "R$ 579,54",
     precoAnterior: "R$ 999,90",
-    desconto: 41,
+    desconto: 42,
     nota: 4.8,
     avaliacoes: 1000,
     estoque: true,
