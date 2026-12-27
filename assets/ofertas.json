@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-27T15:00:30.258Z",
+  "atualizado": "2026-12-27T21:00:34.351Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 59.9,
@@ -16,7 +16,7 @@
       "noMenorPreco": false
     },
     "headset-gamer-com-microfone": {
-      "preco": 107.9,
+      "preco": 109,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
@@ -156,8 +156,8 @@
       "noMenorPreco": false
     },
     "controle-microsoft-wireless-carbon-black-para-xbox-series-x-s-e-pc": {
-      "preco": 419,
-      "desconto": 0,
+      "preco": 414.9,
+      "desconto": 17,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
@@ -240,13 +240,13 @@
       "noMenorPreco": true
     },
     "cadeira-gamer-e-escritorio-x-ray-fit-com-led-rgb-ergonomica-cor-preta-couro-sintetico": {
-      "preco": 588.79,
-      "desconto": 41,
+      "preco": 350,
+      "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
-      "outrosMeios": 639.99,
+      "outrosMeios": null,
       "semJuros": false,
-      "noPix": true,
+      "noPix": false,
       "cupom": null,
       "menor30d": 250.9,
       "menor30dEm": "2026-12-08",
