@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-27T21:00:34.351Z",
+  "atualizado": "2026-12-27T23:49:20.525Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 59.9,
@@ -253,17 +253,17 @@
       "diasHistorico": 25,
       "noMenorPreco": false
     },
-    "fone-de-ouvido-gamer-in-ear-dapon-r11-tws-bluetooth-5-1-rgb-cor-preto": {
-      "preco": 249.99,
+    "fone-sem-fio-lenovo-gm2-pro-5-3-bluetooth-touch-gamer-preto-luz-azul": {
+      "preco": 78.08,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
-      "semJuros": true,
+      "semJuros": false,
       "noPix": false,
       "cupom": null,
-      "menor30d": 249.99,
-      "menor30dEm": "2026-12-01",
+      "menor30d": 78.08,
+      "menor30dEm": "2026-12-27",
       "diasHistorico": 0,
       "noMenorPreco": false
     },

@@ -82,16 +82,6 @@ window.IMAGENS_PRODUTOS = {
     "assets/produtos/extensao-filtro-linha-turbo-pd-regua-5-tomadas-usb-c-inducao/05.webp?v=43a980c098",
     "assets/produtos/extensao-filtro-linha-turbo-pd-regua-5-tomadas-usb-c-inducao/06.webp?v=5c5afb5717"
   ],
-  "fone de ouvido gamer in ear dapon r11 tws bluetooth 5 1 rgb cor preto": [
-    "assets/produtos/fone-de-ouvido-gamer-in-ear-dapon-r11-tws-bluetooth-5-1-rgb-cor-preto/01.webp?v=c961859c24",
-    "assets/produtos/fone-de-ouvido-gamer-in-ear-dapon-r11-tws-bluetooth-5-1-rgb-cor-preto/02.webp?v=fb6f78781e",
-    "assets/produtos/fone-de-ouvido-gamer-in-ear-dapon-r11-tws-bluetooth-5-1-rgb-cor-preto/03.webp?v=769e5995fd",
-    "assets/produtos/fone-de-ouvido-gamer-in-ear-dapon-r11-tws-bluetooth-5-1-rgb-cor-preto/04.webp?v=1e85e06ac7",
-    "assets/produtos/fone-de-ouvido-gamer-in-ear-dapon-r11-tws-bluetooth-5-1-rgb-cor-preto/05.webp?v=15ea249229",
-    "assets/produtos/fone-de-ouvido-gamer-in-ear-dapon-r11-tws-bluetooth-5-1-rgb-cor-preto/06.webp?v=a139db3a7f",
-    "assets/produtos/fone-de-ouvido-gamer-in-ear-dapon-r11-tws-bluetooth-5-1-rgb-cor-preto/07.webp?v=9f95d95bae",
-    "assets/produtos/fone-de-ouvido-gamer-in-ear-dapon-r11-tws-bluetooth-5-1-rgb-cor-preto/08.webp?v=73b935d55e"
-  ],
   "fone de ouvido gamer in ear vellon tws bluetooth 5 0": [
     "assets/produtos/fone-de-ouvido-gamer-in-ear-vellon-tws-bluetooth-5-0/01.webp?v=be75c97266",
     "assets/produtos/fone-de-ouvido-gamer-in-ear-vellon-tws-bluetooth-5-0/02.jpg?v=2e589d1c89",
@@ -101,6 +91,17 @@ window.IMAGENS_PRODUTOS = {
     "assets/produtos/fone-de-ouvido-gamer-in-ear-vellon-tws-bluetooth-5-0/06.jpg?v=a3a12fe16d",
     "assets/produtos/fone-de-ouvido-gamer-in-ear-vellon-tws-bluetooth-5-0/07.jpg?v=dc96d69766",
     "assets/produtos/fone-de-ouvido-gamer-in-ear-vellon-tws-bluetooth-5-0/08.jpg?v=fe7ab8016b"
+  ],
+  "fone sem fio lenovo gm2 pro 5 3 bluetooth touch gamer preto luz azul": [
+    "assets/produtos/fone-sem-fio-lenovo-gm2-pro-5-3-bluetooth-touch-gamer-preto-luz-azul/01.webp?v=8edac78861",
+    "assets/produtos/fone-sem-fio-lenovo-gm2-pro-5-3-bluetooth-touch-gamer-preto-luz-azul/02.webp?v=9ad27acdcd",
+    "assets/produtos/fone-sem-fio-lenovo-gm2-pro-5-3-bluetooth-touch-gamer-preto-luz-azul/03.webp?v=f6457ca227",
+    "assets/produtos/fone-sem-fio-lenovo-gm2-pro-5-3-bluetooth-touch-gamer-preto-luz-azul/04.webp?v=7a19be83bb",
+    "assets/produtos/fone-sem-fio-lenovo-gm2-pro-5-3-bluetooth-touch-gamer-preto-luz-azul/05.webp?v=ba3305475c",
+    "assets/produtos/fone-sem-fio-lenovo-gm2-pro-5-3-bluetooth-touch-gamer-preto-luz-azul/06.webp?v=5aa4c06a27",
+    "assets/produtos/fone-sem-fio-lenovo-gm2-pro-5-3-bluetooth-touch-gamer-preto-luz-azul/07.webp?v=67e19078b6",
+    "assets/produtos/fone-sem-fio-lenovo-gm2-pro-5-3-bluetooth-touch-gamer-preto-luz-azul/08.webp?v=c6f112d79a",
+    "assets/produtos/fone-sem-fio-lenovo-gm2-pro-5-3-bluetooth-touch-gamer-preto-luz-azul/09.webp?v=067f0cd756"
   ],
   "grand theft auto vi playstation 5": [
     "assets/produtos/grand-theft-auto-vi-playstation-5/01.webp?v=dd9d105f9a",
