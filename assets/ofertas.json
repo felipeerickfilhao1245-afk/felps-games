@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-28T03:00:35.242Z",
+  "atualizado": "2026-12-28T15:00:30.387Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 59.9,
@@ -142,9 +142,9 @@
       "noMenorPreco": true
     },
     "fone-de-ouvido-gamer-in-ear-vellon-tws-bluetooth-5-0": {
-      "preco": 38.9,
-      "desconto": 50,
-      "freteGratis": true,
+      "preco": 78.9,
+      "desconto": 0,
+      "freteGratis": false,
       "freteNota": null,
       "outrosMeios": null,
       "semJuros": false,
@@ -153,11 +153,11 @@
       "menor30d": 38.9,
       "menor30dEm": "2026-12-01",
       "diasHistorico": 26,
-      "noMenorPreco": true
+      "noMenorPreco": false
     },
     "controle-microsoft-wireless-carbon-black-para-xbox-series-x-s-e-pc": {
-      "preco": 414.9,
-      "desconto": 17,
+      "preco": 416.97,
+      "desconto": 21,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
