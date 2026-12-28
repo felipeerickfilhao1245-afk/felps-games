@@ -147,6 +147,9 @@ window.IMAGENS_PRODUTOS = {
     "assets/produtos/mouse-gamer-sem-fio/04.webp?v=b918f3a3e2",
     "assets/produtos/mouse-gamer-sem-fio/05.webp?v=64c2ff2f6c"
   ],
+  "sony playstation store gift card r 150 digital": [
+    "assets/produtos/sony-playstation-store-gift-card-r-150-digital/01.webp?v=cf45a11d0d"
+  ],
   "ssd kingston nv3 1 tb m2 nvme pcie 4 0 x4 para pc e ps5": [
     "assets/produtos/ssd-kingston-nv3-1-tb-m2-nvme-pcie-4-0-x4-para-pc-e-ps5/01.webp?v=be2436366c",
     "assets/produtos/ssd-kingston-nv3-1-tb-m2-nvme-pcie-4-0-x4-para-pc-e-ps5/02.webp?v=9d308c18a6",

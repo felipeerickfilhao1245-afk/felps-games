@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-27T23:49:20.525Z",
+  "atualizado": "2026-12-28T00:02:41.697Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 59.9,
@@ -279,6 +279,20 @@
       "menor30d": 37.59,
       "menor30dEm": "2026-12-04",
       "diasHistorico": 25,
+      "noMenorPreco": false
+    },
+    "sony-playstation-store-gift-card-r-150-digital": {
+      "preco": 120,
+      "desconto": 0,
+      "freteGratis": false,
+      "freteNota": null,
+      "outrosMeios": null,
+      "semJuros": true,
+      "noPix": false,
+      "cupom": null,
+      "menor30d": 120,
+      "menor30dEm": "2026-12-28",
+      "diasHistorico": 0,
       "noMenorPreco": false
     }
   }

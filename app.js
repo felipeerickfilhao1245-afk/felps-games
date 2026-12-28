@@ -538,6 +538,29 @@ const PRODUTOS = [
     atencao: "A compatibilidade é somente com controles do PS5 (DualSense), segundo o anúncio. A troca exige abrir o controle e pode exigir solda; confira no anúncio o que acompanha o kit, se o modelo serve na sua versão do controle e se a instalação afeta a garantia.",
     testado: false,
     destaque: null
+  },
+  {
+    nome: "Sony PlayStation Store Gift Card R$ 150 (Digital)",
+    pasta: "sony-playstation-store-gift-card-r-150-digital",
+    nicho: "Games",
+    emoji: "🎮",
+    imagem: "",
+    link: "https://meli.la/1BqmPKM",
+    preco: "R$ 120,00",
+    nota: 5,
+    avaliacoes: 50000,
+    estoque: true,
+    full: false,
+    descricao: "Cartão-presente digital da PlayStation Store no valor de R$ 150, na versão Brasil. O código digital é enviado após a compra e pode ser resgatado na PlayStation Store para comprar jogos e conteúdos digitais, conforme as regras da loja.",
+    publico: "quem joga no PlayStation e quer adicionar R$ 150 de crédito à conta brasileira da PlayStation Store",
+    pros: [
+      "Crédito de R$ 150 na PlayStation Store",
+      "Entrega digital por código",
+      "Versão Brasil, para conta brasileira"
+    ],
+    atencao: "É um produto digital, sem envio de cartão físico: confira no anúncio a região da conta (Brasil), o prazo de envio do código e as regras de validade. O valor fica disponível na carteira da PlayStation Store e não pode ser sacado nem trocado por dinheiro.",
+    testado: false,
+    destaque: null
   }
 ];
 
