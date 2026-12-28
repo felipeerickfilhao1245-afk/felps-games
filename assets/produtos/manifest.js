@@ -132,6 +132,13 @@ window.IMAGENS_PRODUTOS = {
     "assets/produtos/jogo-gta-5-ps5-grand-theft-auto-v-ps5-midia-fisica/04.webp?v=77498129ec",
     "assets/produtos/jogo-gta-5-ps5-grand-theft-auto-v-ps5-midia-fisica/05.webp?v=e69610b325"
   ],
+  "kit 4 grip protetor analogico compativel ps3 ps4 ps5 xbox": [
+    "assets/produtos/kit-4-grip-protetor-analogico-compativel-ps3-ps4-ps5-xbox/01.jpg?v=03489b2139",
+    "assets/produtos/kit-4-grip-protetor-analogico-compativel-ps3-ps4-ps5-xbox/02.jpg?v=fa77378423",
+    "assets/produtos/kit-4-grip-protetor-analogico-compativel-ps3-ps4-ps5-xbox/03.jpg?v=2f08080791",
+    "assets/produtos/kit-4-grip-protetor-analogico-compativel-ps3-ps4-ps5-xbox/04.jpg?v=26aeefae5e",
+    "assets/produtos/kit-4-grip-protetor-analogico-compativel-ps3-ps4-ps5-xbox/05.jpg?v=8927626aed"
+  ],
   "kit teclado e mouse gamer rgb usb com iluminacao led layout abnt2 bk g55": [
     "assets/produtos/kit-teclado-e-mouse-gamer-rgb-usb-com-iluminacao-led-layout-abnt2-bk-g55/01.webp?v=c25c8a20f4",
     "assets/produtos/kit-teclado-e-mouse-gamer-rgb-usb-com-iluminacao-led-layout-abnt2-bk-g55/02.webp?v=6d23538f41",

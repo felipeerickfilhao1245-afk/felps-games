@@ -563,6 +563,32 @@ const PRODUTOS = [
     atencao: "É um produto digital, sem envio de cartão físico: confira no anúncio a região da conta (Brasil), o prazo de envio do código e as regras de validade. O valor fica disponível na carteira da PlayStation Store e não pode ser sacado nem trocado por dinheiro.",
     testado: false,
     destaque: null
+  },
+  {
+    nome: "Kit 4 Grip Protetor Analógico Compatível Ps3 Ps4 Ps5 Xbox",
+    pasta: "kit-4-grip-protetor-analogico-compativel-ps3-ps4-ps5-xbox",
+    nicho: "Games",
+    emoji: "🎮",
+    imagem: "",
+    link: "https://meli.la/1FVECub",
+    preco: "R$ 19,02",
+    precoAnterior: "R$ 24,90",
+    desconto: 23,
+    nota: 4.9,
+    avaliacoes: 1000,
+    estoque: true,
+    full: true,
+    descricao: "Kit com 4 grips protetores para analógicos de controle, com superfície texturizada antiderrapante e anel azul. A instalação é simples: vire o grip do avesso e encaixe sobre o analógico. As imagens mostram o acessório em controles de PS5, PS4, Xbox One, PS3, Xbox 360 e Switch; os controles servem de demonstração e não acompanham o produto.",
+    publico: "quem quer melhorar a aderência dos analógicos e ajudar a proteger os controles de PS5, PS4, PS3, Xbox ou Switch",
+    pros: [
+      "Kit com 4 unidades",
+      "Superfície texturizada antiderrapante",
+      "Ajuda a proteger os analógicos",
+      "Fácil instalação: vire o grip do avesso e encaixe"
+    ],
+    atencao: "Confira no anúncio a compatibilidade com o modelo exato do seu controle e a cor enviada. O título cita PS3, PS4, PS5 e Xbox, e as imagens também mostram Xbox 360, Xbox One e Switch. Os controles das fotos são apenas para demonstração.",
+    testado: false,
+    destaque: null
   }
 ];
 
