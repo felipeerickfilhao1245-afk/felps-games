@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-28T18:00:28.715Z",
+  "atualizado": "2026-12-28T21:00:31.625Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 59.9,
@@ -30,8 +30,8 @@
       "noMenorPreco": false
     },
     "grand-theft-auto-vi-playstation-5": {
-      "preco": 664.05,
-      "desconto": 5,
+      "preco": 579.9,
+      "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
@@ -212,7 +212,7 @@
       "noMenorPreco": false
     },
     "ssd-kingston-nv3-1-tb-m2-nvme-pcie-4-0-x4-para-pc-e-ps5": {
-      "preco": 1149,
+      "preco": 1249,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
