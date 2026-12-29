@@ -1447,7 +1447,7 @@ function cardHtml(produto, destaque, prioridade = false) {
     </div>
     <div class="card-body">
       <span class="tag">${escapeHtml(produto.nicho || "Recomendação")}</span>
-      <h3>${escapeHtml(produto.nome)}</h3>
+      <h3><a href="produtos/${encodeURIComponent(produto.pasta)}.html">${escapeHtml(produto.nome)}</a></h3>
       ${notaHtml(produto)}
       <p class="desc">${escapeHtml(produto.descricao)}</p>
       <p class="ideal"><strong>Ideal para:</strong> ${escapeHtml(produto.publico)}</p>
