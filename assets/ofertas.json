@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-29T12:00:35.063Z",
+  "atualizado": "2026-12-29T15:00:32.927Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 59.9,
@@ -114,8 +114,8 @@
       "noMenorPreco": true
     },
     "jogo-gta-5-ps5-grand-theft-auto-v-ps5-midia-fisica": {
-      "preco": 155.96,
-      "desconto": 21,
+      "preco": 149.97,
+      "desconto": 20,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
@@ -156,13 +156,13 @@
       "noMenorPreco": false
     },
     "controle-microsoft-wireless-carbon-black-para-xbox-series-x-s-e-pc": {
-      "preco": 370.78,
-      "desconto": 0,
+      "preco": 373.41,
+      "desconto": 25,
       "freteGratis": true,
       "freteNota": null,
-      "outrosMeios": null,
+      "outrosMeios": 414.9,
       "semJuros": false,
-      "noPix": false,
+      "noPix": true,
       "cupom": null,
       "menor30d": 336.52,
       "menor30dEm": "2026-12-01",
@@ -254,7 +254,7 @@
       "noMenorPreco": false
     },
     "fone-sem-fio-lenovo-gm2-pro-5-3-bluetooth-touch-gamer-preto-luz-azul": {
-      "preco": 78.99,
+      "preco": 78.08,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
