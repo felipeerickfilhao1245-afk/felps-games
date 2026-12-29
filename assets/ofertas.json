@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-29T03:00:33.305Z",
+  "atualizado": "2026-12-29T09:00:32.266Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 59.9,
@@ -16,7 +16,7 @@
       "noMenorPreco": false
     },
     "headset-gamer-com-microfone": {
-      "preco": 109,
+      "preco": 107.9,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
@@ -170,18 +170,18 @@
       "noMenorPreco": false
     },
     "console-digital-sony-playstation-5-ps5-slim-2-jogos-astro-bot-e-gt7-branco-825": {
-      "preco": 5841,
+      "preco": 5400,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
-      "semJuros": false,
+      "semJuros": true,
       "noPix": false,
       "cupom": null,
-      "menor30d": 5700,
-      "menor30dEm": "2026-12-02",
+      "menor30d": 5400,
+      "menor30dEm": "2026-12-29",
       "diasHistorico": 27,
-      "noMenorPreco": false
+      "noMenorPreco": true
     },
     "console-xbox-series-s-512gb-branco-rrs-00006-branco": {
       "preco": 3665,
@@ -254,12 +254,12 @@
       "noMenorPreco": false
     },
     "fone-sem-fio-lenovo-gm2-pro-5-3-bluetooth-touch-gamer-preto-luz-azul": {
-      "preco": 75.4,
+      "preco": 78.08,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
-      "semJuros": true,
+      "semJuros": false,
       "noPix": false,
       "cupom": null,
       "menor30d": 75.4,
