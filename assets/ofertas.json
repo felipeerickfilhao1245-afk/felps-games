@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-29T00:00:38.206Z",
+  "atualizado": "2026-12-29T03:00:33.305Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 59.9,
@@ -16,7 +16,7 @@
       "noMenorPreco": false
     },
     "headset-gamer-com-microfone": {
-      "preco": 107.9,
+      "preco": 109,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
@@ -30,8 +30,8 @@
       "noMenorPreco": false
     },
     "grand-theft-auto-vi-playstation-5": {
-      "preco": 579.9,
-      "desconto": 0,
+      "preco": 664.05,
+      "desconto": 5,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
@@ -86,9 +86,9 @@
       "noMenorPreco": false
     },
     "caixa-de-som-bluetooth-portatil": {
-      "preco": 710.99,
+      "preco": 544.33,
       "desconto": 0,
-      "freteGratis": true,
+      "freteGratis": false,
       "freteNota": null,
       "outrosMeios": null,
       "semJuros": true,
@@ -156,17 +156,17 @@
       "noMenorPreco": false
     },
     "controle-microsoft-wireless-carbon-black-para-xbox-series-x-s-e-pc": {
-      "preco": 419,
-      "desconto": 0,
+      "preco": 373.41,
+      "desconto": 25,
       "freteGratis": true,
       "freteNota": null,
-      "outrosMeios": null,
+      "outrosMeios": 414.9,
       "semJuros": false,
-      "noPix": false,
+      "noPix": true,
       "cupom": null,
       "menor30d": 336.52,
       "menor30dEm": "2026-12-01",
-      "diasHistorico": 26,
+      "diasHistorico": 27,
       "noMenorPreco": false
     },
     "console-digital-sony-playstation-5-ps5-slim-2-jogos-astro-bot-e-gt7-branco-825": {
@@ -292,7 +292,7 @@
       "cupom": null,
       "menor30d": 120,
       "menor30dEm": "2026-12-28",
-      "diasHistorico": 0,
+      "diasHistorico": 1,
       "noMenorPreco": false
     },
     "kit-4-grip-protetor-analogico-compativel-ps3-ps4-ps5-xbox": {
@@ -306,7 +306,7 @@
       "cupom": null,
       "menor30d": 19.02,
       "menor30dEm": "2026-12-28",
-      "diasHistorico": 0,
+      "diasHistorico": 1,
       "noMenorPreco": false
     }
   }
