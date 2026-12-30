@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-30T18:00:29.989Z",
+  "atualizado": "2026-12-30T21:00:32.321Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 59.9,
@@ -86,8 +86,8 @@
       "noMenorPreco": false
     },
     "caixa-de-som-bluetooth-portatil": {
-      "preco": 500.96,
-      "desconto": 37,
+      "preco": 489,
+      "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
@@ -254,7 +254,7 @@
       "noMenorPreco": false
     },
     "fone-sem-fio-lenovo-gm2-pro-5-3-bluetooth-touch-gamer-preto-luz-azul": {
-      "preco": 78.2,
+      "preco": 74.58,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
