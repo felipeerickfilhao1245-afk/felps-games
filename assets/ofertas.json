@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-31T18:00:34.256Z",
+  "atualizado": "2026-12-31T21:00:30.568Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 59.9,
@@ -30,8 +30,8 @@
       "noMenorPreco": false
     },
     "grand-theft-auto-vi-playstation-5": {
-      "preco": 449.9,
-      "desconto": 10,
+      "preco": 649.99,
+      "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
@@ -254,7 +254,7 @@
       "noMenorPreco": false
     },
     "fone-sem-fio-lenovo-gm2-pro-5-3-bluetooth-touch-gamer-preto-luz-azul": {
-      "preco": 78.08,
+      "preco": 77,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
