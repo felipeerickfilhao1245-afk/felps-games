@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-31T03:00:30.873Z",
+  "atualizado": "2026-12-31T09:00:34.642Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 59.9,
@@ -30,7 +30,7 @@
       "noMenorPreco": false
     },
     "grand-theft-auto-vi-playstation-5": {
-      "preco": 689,
+      "preco": 649.99,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
@@ -86,12 +86,12 @@
       "noMenorPreco": false
     },
     "caixa-de-som-bluetooth-portatil": {
-      "preco": 543.22,
-      "desconto": 32,
-      "freteGratis": true,
+      "preco": 544.33,
+      "desconto": 0,
+      "freteGratis": false,
       "freteNota": null,
       "outrosMeios": null,
-      "semJuros": false,
+      "semJuros": true,
       "noPix": false,
       "cupom": null,
       "menor30d": 446.4,
@@ -114,13 +114,13 @@
       "noMenorPreco": true
     },
     "jogo-gta-5-ps5-grand-theft-auto-v-ps5-midia-fisica": {
-      "preco": 156.92,
-      "desconto": 25,
+      "preco": 159.99,
+      "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
-      "outrosMeios": 168.73,
+      "outrosMeios": null,
       "semJuros": false,
-      "noPix": true,
+      "noPix": false,
       "cupom": null,
       "menor30d": 129,
       "menor30dEm": "2026-12-12",
@@ -254,7 +254,7 @@
       "noMenorPreco": false
     },
     "fone-sem-fio-lenovo-gm2-pro-5-3-bluetooth-touch-gamer-preto-luz-azul": {
-      "preco": 78.2,
+      "preco": 74.58,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
