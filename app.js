@@ -495,7 +495,7 @@ const PRODUTOS = [
     emoji: "🎧",
     imagem: "",
     link: "https://meli.la/2Ry2wyc",
-    preco: "R$ 74,58",
+    preco: "R$ 78,08",
     nota: 4.8,
     avaliacoes: 100000,
     estoque: true,
