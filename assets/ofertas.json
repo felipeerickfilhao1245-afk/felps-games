@@ -1,5 +1,5 @@
 {
-  "atualizado": "2027-01-01T18:00:31.257Z",
+  "atualizado": "2027-01-01T21:00:32.543Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 59.9,
@@ -30,8 +30,8 @@
       "noMenorPreco": true
     },
     "grand-theft-auto-vi-playstation-5": {
-      "preco": 689,
-      "desconto": 0,
+      "preco": 622,
+      "desconto": 24,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
@@ -86,16 +86,16 @@
       "noMenorPreco": true
     },
     "caixa-de-som-bluetooth-portatil": {
-      "preco": 550,
+      "preco": 544.33,
       "desconto": 0,
-      "freteGratis": true,
+      "freteGratis": false,
       "freteNota": null,
       "outrosMeios": null,
       "semJuros": true,
       "noPix": false,
       "cupom": null,
       "menor30d": 446.4,
-      "menor30dEm": "2026-12-02",
+      "menor30dEm": "2026-12-03",
       "diasHistorico": 29,
       "noMenorPreco": false
     },
@@ -165,7 +165,7 @@
       "noPix": false,
       "cupom": null,
       "menor30d": 338.34,
-      "menor30dEm": "2026-12-02",
+      "menor30dEm": "2026-12-03",
       "diasHistorico": 29,
       "noMenorPreco": false
     },
@@ -282,7 +282,7 @@
       "noMenorPreco": false
     },
     "sony-playstation-store-gift-card-r-150-digital": {
-      "preco": 150,
+      "preco": 120,
       "desconto": 0,
       "freteGratis": false,
       "freteNota": null,
