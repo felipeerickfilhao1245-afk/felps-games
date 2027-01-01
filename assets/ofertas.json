@@ -1,5 +1,5 @@
 {
-  "atualizado": "2027-01-01T12:00:28.172Z",
+  "atualizado": "2027-01-01T15:00:29.852Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 59.9,
@@ -156,12 +156,12 @@
       "noMenorPreco": false
     },
     "controle-microsoft-wireless-carbon-black-para-xbox-series-x-s-e-pc": {
-      "preco": 401.11,
-      "desconto": 0,
+      "preco": 439.9,
+      "desconto": 12,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
-      "semJuros": true,
+      "semJuros": false,
       "noPix": false,
       "cupom": null,
       "menor30d": 338.34,
