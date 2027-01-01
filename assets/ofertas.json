@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-31T21:00:30.568Z",
+  "atualizado": "2027-01-01T00:00:31.670Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 59.9,
@@ -25,7 +25,7 @@
       "noPix": false,
       "cupom": null,
       "menor30d": 94.73,
-      "menor30dEm": "2026-12-01",
+      "menor30dEm": "2026-12-02",
       "diasHistorico": 29,
       "noMenorPreco": false
     },
@@ -81,7 +81,7 @@
       "noPix": false,
       "cupom": null,
       "menor30d": 19.9,
-      "menor30dEm": "2026-12-01",
+      "menor30dEm": "2026-12-02",
       "diasHistorico": 29,
       "noMenorPreco": false
     },
@@ -137,7 +137,7 @@
       "noPix": false,
       "cupom": null,
       "menor30d": 72.25,
-      "menor30dEm": "2026-12-01",
+      "menor30dEm": "2026-12-02",
       "diasHistorico": 29,
       "noMenorPreco": true
     },
@@ -151,7 +151,7 @@
       "noPix": false,
       "cupom": null,
       "menor30d": 38.9,
-      "menor30dEm": "2026-12-01",
+      "menor30dEm": "2026-12-02",
       "diasHistorico": 29,
       "noMenorPreco": false
     },
@@ -164,13 +164,13 @@
       "semJuros": false,
       "noPix": false,
       "cupom": null,
-      "menor30d": 336.52,
-      "menor30dEm": "2026-12-01",
+      "menor30d": 338.34,
+      "menor30dEm": "2026-12-02",
       "diasHistorico": 29,
       "noMenorPreco": false
     },
     "console-digital-sony-playstation-5-ps5-slim-2-jogos-astro-bot-e-gt7-branco-825": {
-      "preco": 5841,
+      "preco": 6107,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
@@ -193,7 +193,7 @@
       "noPix": false,
       "cupom": null,
       "menor30d": 3665,
-      "menor30dEm": "2026-12-01",
+      "menor30dEm": "2026-12-02",
       "diasHistorico": 29,
       "noMenorPreco": true
     },
@@ -254,7 +254,7 @@
       "noMenorPreco": false
     },
     "fone-sem-fio-lenovo-gm2-pro-5-3-bluetooth-touch-gamer-preto-luz-azul": {
-      "preco": 77,
+      "preco": 78.99,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
@@ -264,7 +264,7 @@
       "cupom": null,
       "menor30d": 67.07,
       "menor30dEm": "2026-12-29",
-      "diasHistorico": 3,
+      "diasHistorico": 4,
       "noMenorPreco": false
     },
     "2-analogico-magnetico-tmr-melhor-q-hall-effect-controle-ps5": {
