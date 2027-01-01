@@ -1,5 +1,5 @@
 {
-  "atualizado": "2027-01-01T00:00:31.670Z",
+  "atualizado": "2027-01-01T09:00:36.763Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 59.9,
@@ -16,18 +16,18 @@
       "noMenorPreco": false
     },
     "headset-gamer-com-microfone": {
-      "preco": 109,
-      "desconto": 0,
+      "preco": 76.49,
+      "desconto": 40,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
       "semJuros": false,
       "noPix": false,
       "cupom": null,
-      "menor30d": 94.73,
-      "menor30dEm": "2026-12-02",
+      "menor30d": 76.49,
+      "menor30dEm": "2027-01-01",
       "diasHistorico": 29,
-      "noMenorPreco": false
+      "noMenorPreco": true
     },
     "grand-theft-auto-vi-playstation-5": {
       "preco": 649.99,
@@ -58,16 +58,16 @@
       "noMenorPreco": false
     },
     "kit-teclado-e-mouse-gamer-rgb-usb-com-iluminacao-led-layout-abnt2-bk-g55": {
-      "preco": 55.94,
-      "desconto": 29,
+      "preco": 54.51,
+      "desconto": 31,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
       "semJuros": false,
       "noPix": false,
       "cupom": null,
-      "menor30d": 55.94,
-      "menor30dEm": "2026-12-18",
+      "menor30d": 54.51,
+      "menor30dEm": "2027-01-01",
       "diasHistorico": 29,
       "noMenorPreco": true
     },
@@ -80,10 +80,10 @@
       "semJuros": false,
       "noPix": false,
       "cupom": null,
-      "menor30d": 19.9,
+      "menor30d": 20.9,
       "menor30dEm": "2026-12-02",
       "diasHistorico": 29,
-      "noMenorPreco": false
+      "noMenorPreco": true
     },
     "caixa-de-som-bluetooth-portatil": {
       "preco": 550,
@@ -156,12 +156,12 @@
       "noMenorPreco": false
     },
     "controle-microsoft-wireless-carbon-black-para-xbox-series-x-s-e-pc": {
-      "preco": 414.9,
-      "desconto": 17,
+      "preco": 401.11,
+      "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
-      "semJuros": false,
+      "semJuros": true,
       "noPix": false,
       "cupom": null,
       "menor30d": 338.34,
@@ -184,8 +184,8 @@
       "noMenorPreco": false
     },
     "console-xbox-series-s-512gb-branco-rrs-00006-branco": {
-      "preco": 3665,
-      "desconto": 6,
+      "preco": 3899,
+      "desconto": 0,
       "freteGratis": false,
       "freteNota": null,
       "outrosMeios": null,
@@ -195,7 +195,7 @@
       "menor30d": 3665,
       "menor30dEm": "2026-12-02",
       "diasHistorico": 29,
-      "noMenorPreco": true
+      "noMenorPreco": false
     },
     "carregador-turbo-40w-para-iphone-11-12-13-14-pro-max-usb-branco": {
       "preco": 39.99,
@@ -226,27 +226,27 @@
       "noMenorPreco": false
     },
     "adaptador-hub-usb-c-8-em-1-pdo-cabo-tipo-c-hdmi-4k-rj45-ethernet-leitor-de-cartao": {
-      "preco": 46.42,
-      "desconto": 33,
+      "preco": 45.56,
+      "desconto": 37,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
       "semJuros": false,
       "noPix": false,
       "cupom": null,
-      "menor30d": 46.42,
-      "menor30dEm": "2026-12-10",
+      "menor30d": 45.56,
+      "menor30dEm": "2027-01-01",
       "diasHistorico": 29,
       "noMenorPreco": true
     },
     "cadeira-gamer-e-escritorio-x-ray-fit-com-led-rgb-ergonomica-cor-preta-couro-sintetico": {
-      "preco": 588.79,
-      "desconto": 41,
+      "preco": 634.9,
+      "desconto": 36,
       "freteGratis": true,
       "freteNota": null,
-      "outrosMeios": 639.99,
+      "outrosMeios": null,
       "semJuros": false,
-      "noPix": true,
+      "noPix": false,
       "cupom": null,
       "menor30d": 250.9,
       "menor30dEm": "2026-12-08",
@@ -268,12 +268,12 @@
       "noMenorPreco": false
     },
     "2-analogico-magnetico-tmr-melhor-q-hall-effect-controle-ps5": {
-      "preco": 52.37,
-      "desconto": 29,
+      "preco": 73.99,
+      "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
-      "semJuros": false,
+      "semJuros": true,
       "noPix": false,
       "cupom": null,
       "menor30d": 37.59,
@@ -292,7 +292,7 @@
       "cupom": null,
       "menor30d": 120,
       "menor30dEm": "2026-12-28",
-      "diasHistorico": 3,
+      "diasHistorico": 4,
       "noMenorPreco": false
     },
     "kit-4-grip-protetor-analogico-compativel-ps3-ps4-ps5-xbox": {
@@ -306,7 +306,7 @@
       "cupom": null,
       "menor30d": 19.02,
       "menor30dEm": "2026-12-28",
-      "diasHistorico": 3,
+      "diasHistorico": 4,
       "noMenorPreco": false
     }
   }
