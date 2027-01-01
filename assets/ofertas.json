@@ -1,5 +1,5 @@
 {
-  "atualizado": "2027-01-01T15:00:29.852Z",
+  "atualizado": "2027-01-01T18:00:31.257Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 59.9,
@@ -30,7 +30,7 @@
       "noMenorPreco": true
     },
     "grand-theft-auto-vi-playstation-5": {
-      "preco": 649.99,
+      "preco": 689,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
@@ -81,7 +81,7 @@
       "noPix": false,
       "cupom": null,
       "menor30d": 20.9,
-      "menor30dEm": "2026-12-02",
+      "menor30dEm": "2026-12-03",
       "diasHistorico": 29,
       "noMenorPreco": true
     },
@@ -137,7 +137,7 @@
       "noPix": false,
       "cupom": null,
       "menor30d": 72.25,
-      "menor30dEm": "2026-12-02",
+      "menor30dEm": "2026-12-03",
       "diasHistorico": 29,
       "noMenorPreco": true
     },
@@ -151,7 +151,7 @@
       "noPix": false,
       "cupom": null,
       "menor30d": 38.9,
-      "menor30dEm": "2026-12-02",
+      "menor30dEm": "2026-12-03",
       "diasHistorico": 29,
       "noMenorPreco": false
     },
@@ -170,7 +170,7 @@
       "noMenorPreco": false
     },
     "console-digital-sony-playstation-5-ps5-slim-2-jogos-astro-bot-e-gt7-branco-825": {
-      "preco": 6199,
+      "preco": 6107,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
@@ -193,7 +193,7 @@
       "noPix": false,
       "cupom": null,
       "menor30d": 3665,
-      "menor30dEm": "2026-12-02",
+      "menor30dEm": "2026-12-03",
       "diasHistorico": 29,
       "noMenorPreco": false
     },
@@ -240,13 +240,13 @@
       "noMenorPreco": true
     },
     "cadeira-gamer-e-escritorio-x-ray-fit-com-led-rgb-ergonomica-cor-preta-couro-sintetico": {
-      "preco": 634.9,
-      "desconto": 36,
+      "preco": 590.46,
+      "desconto": 40,
       "freteGratis": true,
       "freteNota": null,
-      "outrosMeios": null,
+      "outrosMeios": 634.9,
       "semJuros": false,
-      "noPix": false,
+      "noPix": true,
       "cupom": null,
       "menor30d": 250.9,
       "menor30dEm": "2026-12-08",
