@@ -1,5 +1,5 @@
 {
-  "atualizado": "2027-01-01T21:00:32.543Z",
+  "atualizado": "2027-01-02T00:00:32.435Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 59.9,
@@ -30,13 +30,13 @@
       "noMenorPreco": true
     },
     "grand-theft-auto-vi-playstation-5": {
-      "preco": 622,
-      "desconto": 24,
+      "preco": 385.99,
+      "desconto": 10,
       "freteGratis": true,
       "freteNota": null,
-      "outrosMeios": null,
+      "outrosMeios": 428.88,
       "semJuros": false,
-      "noPix": false,
+      "noPix": true,
       "cupom": null,
       "menor30d": 199,
       "menor30dEm": "2026-12-13",
@@ -86,12 +86,12 @@
       "noMenorPreco": true
     },
     "caixa-de-som-bluetooth-portatil": {
-      "preco": 544.33,
+      "preco": 489,
       "desconto": 0,
-      "freteGratis": false,
+      "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
-      "semJuros": true,
+      "semJuros": false,
       "noPix": false,
       "cupom": null,
       "menor30d": 446.4,
@@ -170,7 +170,7 @@
       "noMenorPreco": false
     },
     "console-digital-sony-playstation-5-ps5-slim-2-jogos-astro-bot-e-gt7-branco-825": {
-      "preco": 6107,
+      "preco": 6199,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
@@ -226,18 +226,18 @@
       "noMenorPreco": false
     },
     "adaptador-hub-usb-c-8-em-1-pdo-cabo-tipo-c-hdmi-4k-rj45-ethernet-leitor-de-cartao": {
-      "preco": 45.56,
-      "desconto": 37,
+      "preco": 69.9,
+      "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
-      "semJuros": false,
+      "semJuros": true,
       "noPix": false,
       "cupom": null,
       "menor30d": 45.56,
       "menor30dEm": "2027-01-01",
       "diasHistorico": 29,
-      "noMenorPreco": true
+      "noMenorPreco": false
     },
     "cadeira-gamer-e-escritorio-x-ray-fit-com-led-rgb-ergonomica-cor-preta-couro-sintetico": {
       "preco": 590.46,
@@ -264,7 +264,7 @@
       "cupom": null,
       "menor30d": 67.07,
       "menor30dEm": "2026-12-29",
-      "diasHistorico": 4,
+      "diasHistorico": 5,
       "noMenorPreco": false
     },
     "2-analogico-magnetico-tmr-melhor-q-hall-effect-controle-ps5": {
