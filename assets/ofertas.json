@@ -1,5 +1,5 @@
 {
-  "atualizado": "2027-01-02T00:00:32.435Z",
+  "atualizado": "2027-01-02T03:00:33.057Z",
   "produtos": {
     "controle-sem-fio-para-pc-e-celular": {
       "preco": 59.9,
@@ -30,13 +30,13 @@
       "noMenorPreco": true
     },
     "grand-theft-auto-vi-playstation-5": {
-      "preco": 385.99,
-      "desconto": 10,
+      "preco": 622,
+      "desconto": 24,
       "freteGratis": true,
       "freteNota": null,
-      "outrosMeios": 428.88,
+      "outrosMeios": null,
       "semJuros": false,
-      "noPix": true,
+      "noPix": false,
       "cupom": null,
       "menor30d": 199,
       "menor30dEm": "2026-12-13",
@@ -86,7 +86,7 @@
       "noMenorPreco": true
     },
     "caixa-de-som-bluetooth-portatil": {
-      "preco": 489,
+      "preco": 599,
       "desconto": 0,
       "freteGratis": true,
       "freteNota": null,
@@ -94,7 +94,7 @@
       "semJuros": false,
       "noPix": false,
       "cupom": null,
-      "menor30d": 446.4,
+      "menor30d": 469.9,
       "menor30dEm": "2026-12-03",
       "diasHistorico": 29,
       "noMenorPreco": false
@@ -268,12 +268,12 @@
       "noMenorPreco": false
     },
     "2-analogico-magnetico-tmr-melhor-q-hall-effect-controle-ps5": {
-      "preco": 73.99,
-      "desconto": 0,
+      "preco": 51.79,
+      "desconto": 30,
       "freteGratis": true,
       "freteNota": null,
       "outrosMeios": null,
-      "semJuros": true,
+      "semJuros": false,
       "noPix": false,
       "cupom": null,
       "menor30d": 37.59,
@@ -282,7 +282,7 @@
       "noMenorPreco": false
     },
     "sony-playstation-store-gift-card-r-150-digital": {
-      "preco": 120,
+      "preco": 150,
       "desconto": 0,
       "freteGratis": false,
       "freteNota": null,
@@ -292,7 +292,7 @@
       "cupom": null,
       "menor30d": 120,
       "menor30dEm": "2026-12-28",
-      "diasHistorico": 4,
+      "diasHistorico": 5,
       "noMenorPreco": false
     },
     "kit-4-grip-protetor-analogico-compativel-ps3-ps4-ps5-xbox": {
@@ -306,7 +306,7 @@
       "cupom": null,
       "menor30d": 19.02,
       "menor30dEm": "2026-12-28",
-      "diasHistorico": 4,
+      "diasHistorico": 5,
       "noMenorPreco": false
     }
   }
